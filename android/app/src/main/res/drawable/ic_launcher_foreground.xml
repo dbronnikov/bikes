@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bay Area ridge / mountain peak -->
+    <path
+        android:fillColor="#1E3A5F"
+        android:fillAlpha="0.65"
+        android:pathData="M18,64 L40,36 L52,50 L66,30 L90,64 Z" />
+    <path
+        android:fillColor="#00D4FF"
+        android:fillAlpha="0.20"
+        android:pathData="M18,64 L40,36 L52,50 L66,30 L90,64 Z" />
+    <!-- Crest highlight -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M24,57 L40,36 L52,50 L66,30 L84,56"
+        android:strokeColor="#00D4FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.4" />
+    <!-- Bicycle wheels -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M34,67 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0"
+        android:strokeColor="#00D4FF"
+        android:strokeWidth="3.2" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M74,67 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0"
+        android:strokeColor="#00D4FF"
+        android:strokeWidth="3.2" />
+    <!-- Bicycle frame -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M34,67 L49,54 L65,54 L53,67 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.0" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M49,54 L47,49 M44,49 L51,49 M74,67 L64,49 L69,49"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.0" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M34,67 L53,67"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.6" />
+</vector>

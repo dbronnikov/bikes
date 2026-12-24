@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bayride_bg_top">#FF0A0F1C</color>
+    <color name="bayride_bg_bottom">#FF000000</color>
+    <color name="bayride_card_bg">#FF171F2E</color>
+    <color name="bayride_sheet_bg">#FF101522</color>
+    <color name="bayride_cyan">#FF00D4FF</color>
+</resources>

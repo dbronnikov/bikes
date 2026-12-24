@@ -1,0 +1,1560 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00481FBC20D230A36031ED30 /* GhostPickerSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55463DE6CCB4DDFD87E6A325 /* GhostPickerSection.swift */; };
+		016DC4E29A6DDCC1C41BC43D /* hawk_hill_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 8FB606A87C54BF75CEF0061A /* hawk_hill_world.json */; };
+		03D3022DFF6722700D3CFE31 /* WahooLegacyProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 415F8DABA278698E440564FA /* WahooLegacyProtocol.swift */; };
+		05A6B7F3AA8DA98E14050EFB /* GhostEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42946255CCB1F69CE9EFEBEE /* GhostEngineTests.swift */; };
+		063F7C28C1A4F5018AA0D71C /* tunitas_creek_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 296F1EBD0834446638840DCA /* tunitas_creek_world.json */; };
+		06835424B6E1275CC0AF6230 /* AuthenticationServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9DCDEED68B84CEA49212D27E /* AuthenticationServices.framework */; };
+		0745C66B4095B463D423D841 /* Trail3DMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 571410B03298A19C6E5481BB /* Trail3DMapView.swift */; };
+		0757BAA721907F5617976B39 /* World3DModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 807BFEBB201184C0E7044A04 /* World3DModels.swift */; };
+		081D81BFC9778CF134EC3E09 /* World3DMetalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B38BBB61ED799F45A03169 /* World3DMetalView.swift */; };
+		08FB8E6000F52B05F661D106 /* GhostDeltaPillView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2AC8328A64A9E54C2E7A894 /* GhostDeltaPillView.swift */; };
+		0AE38CACC354AA93F6840C84 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B902D16BFBF4E75825D7D904 /* MainTabView.swift */; };
+		0B8A77C026B5CAD72DBEBD89 /* tennessee_valley_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 35A1B0E48C2CBACEBC3312A3 /* tennessee_valley_world.json */; };
+		0BDA59DDC73A5858A6413D00 /* mount_tamalpais.json in Resources */ = {isa = PBXBuildFile; fileRef = 92AE59B6AF3F2CAA94F13CF8 /* mount_tamalpais.json */; };
+		0D07993E94E18E4A79304EB8 /* bofax_alpine_dam_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 4BCF5E3BCD1EAD01E2AD39D1 /* bofax_alpine_dam_world.json */; };
+		0D156B55439792756DF7C443 /* HealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9D550DDA2C985B7D546E3BD /* HealthKitService.swift */; };
+		0EE676B5EF834A5FF6AA94C5 /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A0CA282B68C33DD690A86FA8 /* UniformTypeIdentifiers.framework */; };
+		0F72BCE6047D5602253AA818 /* tunnel_grizzly_peak.json in Resources */ = {isa = PBXBuildFile; fileRef = 93B6F98B673B455D98528185 /* tunnel_grizzly_peak.json */; };
+		108CF9C5EBD8C2FBD09444F5 /* tunitas_creek.json in Resources */ = {isa = PBXBuildFile; fileRef = B77C1FBEC30D9CFBA631875C /* tunitas_creek.json */; };
+		13F123963CACC16D2F701809 /* ExtendedAccessoryProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 725F88CDEC7246063BAED43C /* ExtendedAccessoryProtocols.swift */; };
+		142B1ADE931EA5A23E205793 /* TelemetryHUDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 221833EF6827C4322F9C99AA /* TelemetryHUDView.swift */; };
+		142D731B79D785AA2D974995 /* RouteBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC101FBE27FD28491994D990 /* RouteBrowserView.swift */; };
+		144A9FB1E69051EBABB18FAC /* twin_peaks_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 9F0074A203A0401A95505B1D /* twin_peaks_world.json */; };
+		14C575BE80CB78624CAA4A3E /* BayRideApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1FA4B8255218BD4C9EE15E /* BayRideApp.swift */; };
+		1663F7E5E3C0F100C2A9C4E1 /* StravaRoutesImportSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5033305344F06AFF5F453B6E /* StravaRoutesImportSheet.swift */; };
+		16952780A35477E20F2AD992 /* kings_mountain.json in Resources */ = {isa = PBXBuildFile; fileRef = BC5F11602DDAE463E545ADD8 /* kings_mountain.json */; };
+		17CE4EB3EC21F06F2BD048ED /* HRMProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C5005FC3D6ED51CA18DE869 /* HRMProtocol.swift */; };
+		1B2D972091958E92B4C5B1E3 /* bofax_alpine_dam.json in Resources */ = {isa = PBXBuildFile; fileRef = EDE6C1A6D36DE6B6DCAFBEB5 /* bofax_alpine_dam.json */; };
+		1B72E6560E8418E6DC88CFF6 /* RideHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19BAA8A8CC332239DCFDE82A /* RideHistoryView.swift */; };
+		1B78331C9D8ADEA9BE1E6162 /* SegmentEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED593870161154B6AB2F9DBB /* SegmentEngineTests.swift */; };
+		1CA360D406E88008B69ACDC8 /* hawk_hill_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 8FB606A87C54BF75CEF0061A /* hawk_hill_world.json */; };
+		1CD8D5B6012D81C72A791F17 /* mount_hamilton_world.json in Resources */ = {isa = PBXBuildFile; fileRef = ED48AAD0971DD4A59C80C3EE /* mount_hamilton_world.json */; };
+		1DD5F47D93D974D3CE47FFCD /* marin_headlands_loop.json in Resources */ = {isa = PBXBuildFile; fileRef = 9B43E02E5AA75C29ABF47BE3 /* marin_headlands_loop.json */; };
+		21AA07E097480EC8AB0E181C /* FTMSProtocolTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9837F5E8F0977063B830255F /* FTMSProtocolTests.swift */; };
+		2212CDBC120A2B2A42D4CB93 /* tunitas_creek.json in Resources */ = {isa = PBXBuildFile; fileRef = B77C1FBEC30D9CFBA631875C /* tunitas_creek.json */; };
+		23ACD4320687BED73DB3F3A7 /* RideHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19BAA8A8CC332239DCFDE82A /* RideHistoryView.swift */; };
+		247B8E2089369730ECBB88BF /* twin_peaks.json in Resources */ = {isa = PBXBuildFile; fileRef = BE82562A99E2E25E9BED0209 /* twin_peaks.json */; };
+		27DDE1FBF280E3F8FB5265F4 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3A298D97776A7192DA847B41 /* Security.framework */; };
+		29065858F2FF92AE6C6597D9 /* paradise_loop.json in Resources */ = {isa = PBXBuildFile; fileRef = CEE4E86C48FCBA35639991EE /* paradise_loop.json */; };
+		292093574A65B2402C5DEB9C /* RideDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4660AA4EB32961193E3929A5 /* RideDetailView.swift */; };
+		2AC373036DE66F0B9AD01D5E /* PlatformSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40E2A287659FEE27CE2D6CC4 /* PlatformSupport.swift */; };
+		2B5B580C2BD62DC551B4C3D1 /* WorkoutLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DB2CD3373AFC7DFCA53D2BB /* WorkoutLibraryView.swift */; };
+		2D6924A25586D411289A0617 /* CSCAndSensorProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58DD5BB6C4A477E4DEFA811E /* CSCAndSensorProtocols.swift */; };
+		2E7AE79C29C99D6B2E2BB04D /* mount_diablo.json in Resources */ = {isa = PBXBuildFile; fileRef = E6549848CE1EE047BBD0AA4E /* mount_diablo.json */; };
+		30DC2F483502FE5816DBCFED /* TelemetrySample.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81C497A19857244F480A6EF7 /* TelemetrySample.swift */; };
+		31FD253B7D8F4D1224D76658 /* World3DSplineAndGeometryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD763F864A41F648D1B3D510 /* World3DSplineAndGeometryTests.swift */; };
+		330E4A3204B3F4352950EE11 /* StravaSegmentCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1140BB48343D2D89FF74F498 /* StravaSegmentCache.swift */; };
+		353C80283AB731008AAA925A /* BikeSimulator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D5D5B74C6F11992AE2C338 /* BikeSimulator.swift */; };
+		39876DC791874D5960E29F30 /* TelemetryArbitratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94D9E235A621E667132FA5AE /* TelemetryArbitratorTests.swift */; };
+		3A348DB0B17BA5D837C371EE /* RideDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4660AA4EB32961193E3929A5 /* RideDetailView.swift */; };
+		3ADF932EAA0BF070FDE20E5A /* kings_mountain.json in Resources */ = {isa = PBXBuildFile; fileRef = BC5F11602DDAE463E545ADD8 /* kings_mountain.json */; };
+		3BB682AF684D302ACB02FA0F /* tunitas_creek_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 296F1EBD0834446638840DCA /* tunitas_creek_world.json */; };
+		3C4A63DBFB34F302C84E1D17 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 400B9CAA2288ED005440CB31 /* Assets.xcassets */; };
+		3D9597125F15BD97D59228CE /* GhostDeltaPillView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2AC8328A64A9E54C2E7A894 /* GhostDeltaPillView.swift */; };
+		3EF508DAB12503BC7A940BA6 /* ExtendedAccessoryProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 725F88CDEC7246063BAED43C /* ExtendedAccessoryProtocols.swift */; };
+		408DBC99924FC44356247654 /* canada_road_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 1BCE77AC294D81D1D57D5AE9 /* canada_road_world.json */; };
+		40BBF227D05DC6E74903B08B /* RouteEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4905F9A64E50BA886D9A62A9 /* RouteEngine.swift */; };
+		44985D10AE595A655DDF1FDD /* page_mill_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 539DA49BF6C9DF46A47A77A2 /* page_mill_world.json */; };
+		44D8041FF64AEF2AA5E24A60 /* paradise_loop.json in Resources */ = {isa = PBXBuildFile; fileRef = CEE4E86C48FCBA35639991EE /* paradise_loop.json */; };
+		46B2B962F77AAB0E8F71926E /* PhysicsEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75778C22825338AA742F7243 /* PhysicsEngineTests.swift */; };
+		46D996C2E0E7F8EE4BC3B18C /* FITFileEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDB724EE62EC1C924D381F2A /* FITFileEncoder.swift */; };
+		46DE65CB93A3C96CCF61C486 /* marin_headlands_loop.json in Resources */ = {isa = PBXBuildFile; fileRef = 9B43E02E5AA75C29ABF47BE3 /* marin_headlands_loop.json */; };
+		478276BF934BB8F50FB2F703 /* GhostEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56168F1F04905CCD6F3CA31F /* GhostEngine.swift */; };
+		498EE73F4C4AF5E182728FE0 /* WorkoutEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5112330526D9D8F284BA2DB9 /* WorkoutEngine.swift */; };
+		49CE5F4A105AB2D13D7E1E15 /* highway_9_saratoga_world.json in Resources */ = {isa = PBXBuildFile; fileRef = C3C61B411B1F21B928419AF3 /* highway_9_saratoga_world.json */; };
+		4A63362FDE777B3D64B9EF7A /* WorkoutEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D88A56C703E53A0FD370D13 /* WorkoutEngineTests.swift */; };
+		4B1ADFD7BD4FD77F35E623DF /* BikeComputerBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 622CCFA64965C264B32486F4 /* BikeComputerBridge.swift */; };
+		4B75973ACD5981F62E4DAE19 /* kings_mountain_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 302E0E284996A40826A1C58A /* kings_mountain_world.json */; };
+		4BC88486270647462825EDB1 /* sawyer_camp.json in Resources */ = {isa = PBXBuildFile; fileRef = 00A364FFF7ADDFA022CC58EA /* sawyer_camp.json */; };
+		4CB682FBB75B241109572CEE /* SegmentEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED593870161154B6AB2F9DBB /* SegmentEngineTests.swift */; };
+		4D3A8FAB3D4FD2624CA3F185 /* ElevationProfileHUD.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE7EC6D63D7F8D4F5C7A4297 /* ElevationProfileHUD.swift */; };
+		4D65EC9D6F87A904AC22936F /* kings_mountain_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 302E0E284996A40826A1C58A /* kings_mountain_world.json */; };
+		4E113BEDAA802C5EB96A71BB /* FTMSProtocolTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9837F5E8F0977063B830255F /* FTMSProtocolTests.swift */; };
+		4EE58F086E2F06B8E72CBF4F /* SegmentHUDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C20754A212E10C2ED69D5377 /* SegmentHUDView.swift */; };
+		503F0C6C8124B050108EAE19 /* RideSessionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC48318C069AFC69B9843106 /* RideSessionController.swift */; };
+		517FBA6A7C8A7B5A92B5CFCF /* BikeComputerAndFITTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBF8FB30F43724E302685374 /* BikeComputerAndFITTests.swift */; };
+		52FB7B4A4744C02DF2A4D4F9 /* old_la_honda_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 56DE133D1123E0FD7C7945AF /* old_la_honda_world.json */; };
+		54B98ED873C8B5C7E52C2FAF /* FTMSProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = E048A6578EE8F0CDD874CD52 /* FTMSProtocol.swift */; };
+		556EB7CEBFD905D9B2DC4AA4 /* TelemetryHUDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 221833EF6827C4322F9C99AA /* TelemetryHUDView.swift */; };
+		566E09D83B4C85AC7D5342A0 /* World3DSpline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67595E123F1CECF307F259A9 /* World3DSpline.swift */; };
+		568FF2946C4815A3A12C9CF3 /* TelemetryArbitratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94D9E235A621E667132FA5AE /* TelemetryArbitratorTests.swift */; };
+		56E5628C403C21B6B25A1886 /* GPXParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 932842D728DB3FB583CF7F35 /* GPXParser.swift */; };
+		57D704F1670DCAB58D51F1D4 /* World3DDataTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C4D94303E9B4C13AF9C31D3 /* World3DDataTests.swift */; };
+		58A7D305338E44B15935570B /* DeviceModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B6D96B73129D29672C7638C /* DeviceModels.swift */; };
+		58D6744B3D77F312E1C8DA58 /* GhostFileCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EFB9724E823444179E04FD9 /* GhostFileCodec.swift */; };
+		58EE5A678937F1748A93A5A4 /* SegmentEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81701ECC61F05FA35790651B /* SegmentEngine.swift */; };
+		596499EE75285DD51B2DC8B5 /* mount_diablo.json in Resources */ = {isa = PBXBuildFile; fileRef = E6549848CE1EE047BBD0AA4E /* mount_diablo.json */; };
+		598907C4887AE9C3062049E7 /* canada_road.json in Resources */ = {isa = PBXBuildFile; fileRef = DB560054113C14F6231954E1 /* canada_road.json */; };
+		5C0617C85F882BB41BC55F38 /* StravaSegmentsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1AE5A2CE3007475CC24522D /* StravaSegmentsTests.swift */; };
+		5C7C08F8C5AE03D634C43AC9 /* Trail3DMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 571410B03298A19C6E5481BB /* Trail3DMapView.swift */; };
+		5DC83DF427E9CD71A7794AFE /* page_mill_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 539DA49BF6C9DF46A47A77A2 /* page_mill_world.json */; };
+		5E017A21B88CFEEE301B5826 /* GhostEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42946255CCB1F69CE9EFEBEE /* GhostEngineTests.swift */; };
+		5E9352CCA92670D32D7CEC32 /* MacPlatformTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4508869B08FE9C4AB9F602F7 /* MacPlatformTests.swift */; };
+		609DA78093929A05C34AEBAE /* GhostEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56168F1F04905CCD6F3CA31F /* GhostEngine.swift */; };
+		60DB81ED4A53146C6A474372 /* bofax_alpine_dam_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 4BCF5E3BCD1EAD01E2AD39D1 /* bofax_alpine_dam_world.json */; };
+		6108C5415A1B0CAAEDEC19AE /* mount_diablo_world.json in Resources */ = {isa = PBXBuildFile; fileRef = D3B6AA26D0986E9D941F8A4E /* mount_diablo_world.json */; };
+		61E00FFBEFD24638903E68F5 /* TelemetrySample.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81C497A19857244F480A6EF7 /* TelemetrySample.swift */; };
+		6251BE75AE0F3BDC27ED3DD2 /* StructuredWorkout.swift in Sources */ = {isa = PBXBuildFile; fileRef = B27398CED1FF7E0CC3B39D3D /* StructuredWorkout.swift */; };
+		626980415911B2AA334C4931 /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FCA33DC46711A2901BA0E475 /* AppKit.framework */; };
+		65636C2BA8257985600B5C36 /* World3DController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56EF91DB7714BBACE564C359 /* World3DController.swift */; };
+		65BD0453CEB725174B8B2E23 /* RouteEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 073EC808709445EE98A128FE /* RouteEngineTests.swift */; };
+		66674FA114FF866F61C1103F /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6572167DD6FD77E414CE3475 /* Metal.framework */; };
+		66B31DECBC6A6BEBB68E6FA7 /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6572167DD6FD77E414CE3475 /* Metal.framework */; };
+		66E94B13E902941EC8CF14A5 /* tennessee_valley_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 35A1B0E48C2CBACEBC3312A3 /* tennessee_valley_world.json */; };
+		699C3B783926D129553EF761 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D2BF1F8A21A948407599264 /* KeychainHelper.swift */; };
+		69D812C0B01DF98283D527D8 /* RouteEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 073EC808709445EE98A128FE /* RouteEngineTests.swift */; };
+		69FECAA32604C7DAD496DC81 /* ANTFECProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7384D4AEBD5E24AD9C63E210 /* ANTFECProtocol.swift */; };
+		6A2881C8525DCF9441DC818A /* DeviceCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1AF58D109BFBD08AC6D9823 /* DeviceCatalog.swift */; };
+		6AB3310C16836D0A9D4075E9 /* twin_peaks_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 9F0074A203A0401A95505B1D /* twin_peaks_world.json */; };
+		6B01F3A43BFA8D76E0593688 /* paradise_loop_world.json in Resources */ = {isa = PBXBuildFile; fileRef = F722B2C715590A96C224B0BA /* paradise_loop_world.json */; };
+		6C00E83A4A076FDB5C02DEF3 /* highway_9_saratoga_world.json in Resources */ = {isa = PBXBuildFile; fileRef = C3C61B411B1F21B928419AF3 /* highway_9_saratoga_world.json */; };
+		6C8E7A0BB4AE16B6BAD35353 /* presidio_lands_end.json in Resources */ = {isa = PBXBuildFile; fileRef = 029F95F60E713988276896AD /* presidio_lands_end.json */; };
+		6E09C2F7E066FC937A25CA54 /* tunnel_grizzly_peak_world.json in Resources */ = {isa = PBXBuildFile; fileRef = E75B0046E05A0076FFCFA67F /* tunnel_grizzly_peak_world.json */; };
+		6E8E6B6E6E03DDC699837BE8 /* RideHistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB385943591B43F6B52D07E3 /* RideHistoryStore.swift */; };
+		6ED1D1D28C68CF9AB92B0F6D /* PlatformSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40E2A287659FEE27CE2D6CC4 /* PlatformSupport.swift */; };
+		6F0E08FEB4C096F6C0E366FD /* World3DDataTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C4D94303E9B4C13AF9C31D3 /* World3DDataTests.swift */; };
+		71EA1E78A7A47F1F1ADD6105 /* FITFileDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36BEFE3F6CCF30F0659728FF /* FITFileDecoder.swift */; };
+		73A08F8B9A652A9E021261E4 /* highway_9_saratoga.json in Resources */ = {isa = PBXBuildFile; fileRef = 3F0111A2822005B5D83D1CC1 /* highway_9_saratoga.json */; };
+		73D66FADCEA16A156C94C1FE /* bay_area_segments.json in Resources */ = {isa = PBXBuildFile; fileRef = 8A311AC6A99E12034CBDF74B /* bay_area_segments.json */; };
+		74615D0735E0579BCD116C27 /* SegmentModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE3F4484E01FF4CDC46D8B5A /* SegmentModels.swift */; };
+		75C1A84A5424A3143D14475A /* FITFileDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36BEFE3F6CCF30F0659728FF /* FITFileDecoder.swift */; };
+		75FE413F1912C165C984835A /* paradise_loop_world.json in Resources */ = {isa = PBXBuildFile; fileRef = F722B2C715590A96C224B0BA /* paradise_loop_world.json */; };
+		762BB969ED0A47BC95CBBC83 /* StravaSegmentsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1AE5A2CE3007475CC24522D /* StravaSegmentsTests.swift */; };
+		76E16303D496403F9A901D50 /* AuthenticationServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9DCDEED68B84CEA49212D27E /* AuthenticationServices.framework */; };
+		773270CA1F6FB55097B661AD /* FITFileEncoderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7903190CA833310F4A0A8D8B /* FITFileEncoderTests.swift */; };
+		78D9FC9D75319E84BA622713 /* RideCockpitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F026874A10D61ED39D43302 /* RideCockpitView.swift */; };
+		7D2D51E8F4C0182E266E775B /* canada_road_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 1BCE77AC294D81D1D57D5AE9 /* canada_road_world.json */; };
+		83001A09A057AF0A151C6B11 /* ExtendedProtocolsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9227F5C1518B1ABD2150DA09 /* ExtendedProtocolsTests.swift */; };
+		846C605D3983AFC01C574DB0 /* CSCAndSensorProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58DD5BB6C4A477E4DEFA811E /* CSCAndSensorProtocols.swift */; };
+		850B0FA1CA269C93BC765E29 /* tunnel_grizzly_peak.json in Resources */ = {isa = PBXBuildFile; fileRef = 93B6F98B673B455D98528185 /* tunnel_grizzly_peak.json */; };
+		8598054D3F0E3DBB1BCD1138 /* old_la_honda.json in Resources */ = {isa = PBXBuildFile; fileRef = 540E7AC2ED12C9025B30BF99 /* old_la_honda.json */; };
+		8688D1E110F75582785E8B2B /* RouteCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 232F7C858D24C5237D10B3D1 /* RouteCardView.swift */; };
+		87954A72619A801360631C5F /* ExtendedProtocolsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9227F5C1518B1ABD2150DA09 /* ExtendedProtocolsTests.swift */; };
+		87D1CB494CE1852939DAD227 /* RideSummarySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AA3E988E1AD721EAFBD5EA1 /* RideSummarySheet.swift */; };
+		88FE846E9F2D4577CFEFC31A /* BluetoothManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B71DAEB73382C3722A76B98 /* BluetoothManager.swift */; };
+		8988B6536568B26373EC021E /* WahooLegacyProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 415F8DABA278698E440564FA /* WahooLegacyProtocol.swift */; };
+		8A3CCA54189F2D58159ADCFF /* World3DGeometryBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BFF6A66BF1CD2ABD14E9BE1 /* World3DGeometryBuilder.swift */; };
+		8A6D8CC887ED0E7E2508BA64 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3A298D97776A7192DA847B41 /* Security.framework */; };
+		8B2086ED7B798EE3F8B8C624 /* RouteEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4905F9A64E50BA886D9A62A9 /* RouteEngine.swift */; };
+		8B53A24F0CFA29141F412B48 /* RideHistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB385943591B43F6B52D07E3 /* RideHistoryStore.swift */; };
+		8CA3098A85FDB8F3F4C6DB6D /* hawk_hill.json in Resources */ = {isa = PBXBuildFile; fileRef = AAFDA0E68440AE2C485275A2 /* hawk_hill.json */; };
+		8DE45EA339D767A30AEFE649 /* BayRideMacCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7D09B13DEC41A911A98F2BC /* BayRideMacCommands.swift */; };
+		8F57582A8A372414CFE6481B /* presidio_lands_end_world.json in Resources */ = {isa = PBXBuildFile; fileRef = FFB2296F3AF80DC972590C95 /* presidio_lands_end_world.json */; };
+		8F704ED96B42DF31DFD17A21 /* montebello.json in Resources */ = {isa = PBXBuildFile; fileRef = F6E5775747F11BC09B9AE964 /* montebello.json */; };
+		900A811B100C0AF06347D2D5 /* SegmentEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81701ECC61F05FA35790651B /* SegmentEngine.swift */; };
+		90C04AEBB5EC5D85A8F4FD52 /* bofax_alpine_dam.json in Resources */ = {isa = PBXBuildFile; fileRef = EDE6C1A6D36DE6B6DCAFBEB5 /* bofax_alpine_dam.json */; };
+		90E43CC843DF760780A59632 /* DeviceCatalogTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E8ADAC93795324647C0525C /* DeviceCatalogTests.swift */; };
+		91B3AE400F0E551DA19205E8 /* DeviceCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1AF58D109BFBD08AC6D9823 /* DeviceCatalog.swift */; };
+		91CB1127163FD396B7AE1787 /* MapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 74F30A476524DDD17F5ECBBB /* MapKit.framework */; };
+		942164BD5DA442870860EAF1 /* StravaService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59C636846D79D7FD71139DEC /* StravaService.swift */; };
+		955DEFA12149C1B3C7BD0088 /* World3DShaders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8488EFC8B1B505224EF13D0D /* World3DShaders.swift */; };
+		96D9AF14005B2D016002D030 /* montebello_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 78433C0D1FB8EBFABA4C8260 /* montebello_world.json */; };
+		9726D6B8823E6A0D38FCBC72 /* old_la_honda.json in Resources */ = {isa = PBXBuildFile; fileRef = 540E7AC2ED12C9025B30BF99 /* old_la_honda.json */; };
+		98868CDC1764FFD993D86B1D /* DeviceModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B6D96B73129D29672C7638C /* DeviceModels.swift */; };
+		9894636A4B0628EA96B82F21 /* montebello_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 78433C0D1FB8EBFABA4C8260 /* montebello_world.json */; };
+		991C0A71A8E4C4CC1AE234BC /* bay_area_segments.json in Resources */ = {isa = PBXBuildFile; fileRef = 8A311AC6A99E12034CBDF74B /* bay_area_segments.json */; };
+		99310455BF90AC6F2F593BDF /* GhostFileCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EFB9724E823444179E04FD9 /* GhostFileCodec.swift */; };
+		997BB309E907F4D0F901CF98 /* mount_tamalpais_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 067D6CBEE81D0FC8C01D2F5E /* mount_tamalpais_world.json */; };
+		9A50092B477DED0CCBB7205A /* tennessee_valley.json in Resources */ = {isa = PBXBuildFile; fileRef = 69D55F7F200DB33027C3B272 /* tennessee_valley.json */; };
+		9C98C082429E59F9C39C64D5 /* World3DController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56EF91DB7714BBACE564C359 /* World3DController.swift */; };
+		9CE4975C4EDD7BF7B7DBB713 /* sawyer_camp_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 818C124C5B2CECA01133922E /* sawyer_camp_world.json */; };
+		9F01B253EDCB680022C5DAA2 /* BayRideApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1FA4B8255218BD4C9EE15E /* BayRideApp.swift */; };
+		A13673AF44E299D9F41B3EBC /* SegmentModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE3F4484E01FF4CDC46D8B5A /* SegmentModels.swift */; };
+		A14A359EE6FF5B71E8BDF4FD /* StravaSegmentCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1140BB48343D2D89FF74F498 /* StravaSegmentCache.swift */; };
+		A238835F4BB0AD8A27D0803C /* HrmProtocolTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D61B3B9DC1CE0A791653AF91 /* HrmProtocolTests.swift */; };
+		A2808D1591871DD28B0EA7AD /* RouteCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 232F7C858D24C5237D10B3D1 /* RouteCardView.swift */; };
+		A2C1AF6694C136CC66B45774 /* page_mill.json in Resources */ = {isa = PBXBuildFile; fileRef = A40CA43A4F38D6DF66A4C325 /* page_mill.json */; };
+		A33AD1686F866770746C2D30 /* GPXParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B46DC1F367BDA83533A939E /* GPXParserTests.swift */; };
+		A3FE78579965A95A2CED777E /* montebello.json in Resources */ = {isa = PBXBuildFile; fileRef = F6E5775747F11BC09B9AE964 /* montebello.json */; };
+		A86462E6D5C0D96FCFC41660 /* MetalKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B3BFCBA77A82F332BAA3CC8C /* MetalKit.framework */; };
+		A953324F6144348ECB7122A1 /* PhysicsEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75778C22825338AA742F7243 /* PhysicsEngineTests.swift */; };
+		A9B752F85622578B09BC9A63 /* WorkoutEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D88A56C703E53A0FD370D13 /* WorkoutEngineTests.swift */; };
+		AA1ADDCB053C63B0832E0533 /* RouteLaunchSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE706FB4CA57806D6B71D9D7 /* RouteLaunchSheet.swift */; };
+		AA442BC069B5BDEBACE8F100 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C362D2905140A55F6AF5CC0 /* AppState.swift */; };
+		ABE8E91F5895403B89106632 /* BikeSimulator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D5D5B74C6F11992AE2C338 /* BikeSimulator.swift */; };
+		AFE2E20F406B65E4DEEDFE6F /* old_la_honda_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 56DE133D1123E0FD7C7945AF /* old_la_honda_world.json */; };
+		B0C11BAD0FFE8478028A3671 /* SensorsAndSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A9396C251DD8530CB39225E /* SensorsAndSettingsView.swift */; };
+		B125ECDDFCB7DB68C2AE5A5D /* World3DModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 807BFEBB201184C0E7044A04 /* World3DModels.swift */; };
+		B2D012ADC972CA170C24C38D /* BluetoothManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B71DAEB73382C3722A76B98 /* BluetoothManager.swift */; };
+		B3474731385FE7166CB7A600 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 400B9CAA2288ED005440CB31 /* Assets.xcassets */; };
+		B5146BEA4EA31570DB9E9F2D /* GPXParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B46DC1F367BDA83533A939E /* GPXParserTests.swift */; };
+		B62FC363206A3DC612270354 /* RideSessionControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 937C77D097BFE69C30BABF44 /* RideSessionControllerTests.swift */; };
+		B6A0487FE11A3F13C95EA772 /* highway_9_saratoga.json in Resources */ = {isa = PBXBuildFile; fileRef = 3F0111A2822005B5D83D1CC1 /* highway_9_saratoga.json */; };
+		B757072516480040428504E3 /* SegmentHUDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C20754A212E10C2ED69D5377 /* SegmentHUDView.swift */; };
+		B76F30F4A17AD9C4260ED9B3 /* ElevationProfileHUD.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE7EC6D63D7F8D4F5C7A4297 /* ElevationProfileHUD.swift */; };
+		B7C7AE95FFEC7E9279F7A095 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D2BF1F8A21A948407599264 /* KeychainHelper.swift */; };
+		B959A1EB1074BCCC0C7872F4 /* World3DGeometryBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BFF6A66BF1CD2ABD14E9BE1 /* World3DGeometryBuilder.swift */; };
+		B97C820AEFE3CE0B99A378B9 /* RideSummarySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AA3E988E1AD721EAFBD5EA1 /* RideSummarySheet.swift */; };
+		BB033ACF61CE4C6D75625665 /* MapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 74F30A476524DDD17F5ECBBB /* MapKit.framework */; };
+		BC835B74637EF0C0A00F0437 /* DeviceCatalogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4425850695EBA907DF666308 /* DeviceCatalogView.swift */; };
+		BCE77FDB24722F37EAF38551 /* PhysicsEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1164931ED176BBAFCC88EB4 /* PhysicsEngine.swift */; };
+		BE5129EF15D2358807509D6C /* TrailRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDD2BB4E15F52B1A561A3282 /* TrailRoute.swift */; };
+		BE5E3C2205DFCA36429ECCAC /* HealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9D550DDA2C985B7D546E3BD /* HealthKitService.swift */; };
+		BE91886E636064C4A4081EE8 /* mount_hamilton_world.json in Resources */ = {isa = PBXBuildFile; fileRef = ED48AAD0971DD4A59C80C3EE /* mount_hamilton_world.json */; };
+		BEA868B1F44F46D412227486 /* canada_road.json in Resources */ = {isa = PBXBuildFile; fileRef = DB560054113C14F6231954E1 /* canada_road.json */; };
+		C04BE3AA0631DC6481A9F3C0 /* WorkoutEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5112330526D9D8F284BA2DB9 /* WorkoutEngine.swift */; };
+		C0FC5F6FCF665DB081354A4E /* SimulatorControlsOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3092777602DC8D83FA543DF /* SimulatorControlsOverlay.swift */; };
+		C2DDDC0FBFC992A126A312EC /* StructuredWorkout.swift in Sources */ = {isa = PBXBuildFile; fileRef = B27398CED1FF7E0CC3B39D3D /* StructuredWorkout.swift */; };
+		C7576A3AE1A59B705BA1903A /* presidio_lands_end.json in Resources */ = {isa = PBXBuildFile; fileRef = 029F95F60E713988276896AD /* presidio_lands_end.json */; };
+		C7F7F50724F7DFFDC000F958 /* RideSessionControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 937C77D097BFE69C30BABF44 /* RideSessionControllerTests.swift */; };
+		C7FF25A78AE2D2CF6AD75123 /* tennessee_valley.json in Resources */ = {isa = PBXBuildFile; fileRef = 69D55F7F200DB33027C3B272 /* tennessee_valley.json */; };
+		C83A97B57785BE8349571544 /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A0CA282B68C33DD690A86FA8 /* UniformTypeIdentifiers.framework */; };
+		C9B861A1070831E911E0C4CC /* WorkoutLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DB2CD3373AFC7DFCA53D2BB /* WorkoutLibraryView.swift */; };
+		C9F6D07C403B1A574ED12084 /* DeviceCatalogTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E8ADAC93795324647C0525C /* DeviceCatalogTests.swift */; };
+		CA448D2231035D55BBB4E2F2 /* marin_headlands_loop_world.json in Resources */ = {isa = PBXBuildFile; fileRef = B27AB207013CF497ED18F332 /* marin_headlands_loop_world.json */; };
+		CA681371C9DD0C1821211BB1 /* HRMProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C5005FC3D6ED51CA18DE869 /* HRMProtocol.swift */; };
+		CAE118875F879568D8A91468 /* SensorsAndSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A9396C251DD8530CB39225E /* SensorsAndSettingsView.swift */; };
+		CD899911952BC1C2ACD556F4 /* RideCockpitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F026874A10D61ED39D43302 /* RideCockpitView.swift */; };
+		D03B0D8C582DE741799CECED /* GhostPickerSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55463DE6CCB4DDFD87E6A325 /* GhostPickerSection.swift */; };
+		D0DC9F781B766C86EB04699E /* HrmProtocolTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D61B3B9DC1CE0A791653AF91 /* HrmProtocolTests.swift */; };
+		D1593E949957A2491F6BF844 /* FITFileEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDB724EE62EC1C924D381F2A /* FITFileEncoder.swift */; };
+		D2983F58F0A6E454D78CFD18 /* TrailRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDD2BB4E15F52B1A561A3282 /* TrailRoute.swift */; };
+		D36910CE77C6C13ABE76F54D /* RideRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E96C420515C9775C7A443B2 /* RideRecord.swift */; };
+		D4C08DC2EC99E9EC19CE416E /* MetalKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B3BFCBA77A82F332BAA3CC8C /* MetalKit.framework */; };
+		D5E11FB8AB1C57DD38B0D717 /* redwood_pinehurst_world.json in Resources */ = {isa = PBXBuildFile; fileRef = CABC36F97D9C908CAA455DC1 /* redwood_pinehurst_world.json */; };
+		D63CF6DBA9B882F92927EC9A /* mount_hamilton.json in Resources */ = {isa = PBXBuildFile; fileRef = A6C28E1AF6148C780B584C56 /* mount_hamilton.json */; };
+		D6E3462A90EBCCEDD1D70B15 /* hawk_hill.json in Resources */ = {isa = PBXBuildFile; fileRef = AAFDA0E68440AE2C485275A2 /* hawk_hill.json */; };
+		D8216D50194E60DF2C03442B /* mount_hamilton.json in Resources */ = {isa = PBXBuildFile; fileRef = A6C28E1AF6148C780B584C56 /* mount_hamilton.json */; };
+		D8585D0D34D9B6F08CE22A98 /* marin_headlands_loop_world.json in Resources */ = {isa = PBXBuildFile; fileRef = B27AB207013CF497ED18F332 /* marin_headlands_loop_world.json */; };
+		D8CAD4C2A048356DABA58C23 /* StravaService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59C636846D79D7FD71139DEC /* StravaService.swift */; };
+		DBEFB0281C9E0F9D8D9B5E5A /* GhostModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = C919748BA7F6650F2A600D44 /* GhostModels.swift */; };
+		DD620A39E4026D801D9FD6BD /* CoreBluetooth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9840FCBBED8BA3807E8EEE5C /* CoreBluetooth.framework */; };
+		DDC633873364514002D11A10 /* HealthKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 394E98749DD3E0EF6D2A0DBD /* HealthKit.framework */; };
+		DEA1537FF92ECF6BFF37B289 /* TelemetryArbitrator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20DAD47B8CAB68C3087CE1C /* TelemetryArbitrator.swift */; };
+		DF16AED034AF6B2E5C531D95 /* redwood_pinehurst.json in Resources */ = {isa = PBXBuildFile; fileRef = E93B916E9154149177C6CFB5 /* redwood_pinehurst.json */; };
+		DFFFF34A58EFBD0B5EF256B2 /* FTMSProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = E048A6578EE8F0CDD874CD52 /* FTMSProtocol.swift */; };
+		E07863FC59635F8118B0E58B /* BikeComputerAndFITTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBF8FB30F43724E302685374 /* BikeComputerAndFITTests.swift */; };
+		E1C045B16D150CB7CF30A5C6 /* PhysicsEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1164931ED176BBAFCC88EB4 /* PhysicsEngine.swift */; };
+		E202811ADC7011086EA2DF88 /* redwood_pinehurst_world.json in Resources */ = {isa = PBXBuildFile; fileRef = CABC36F97D9C908CAA455DC1 /* redwood_pinehurst_world.json */; };
+		E208EEDA6DC9A96716D59457 /* sawyer_camp.json in Resources */ = {isa = PBXBuildFile; fileRef = 00A364FFF7ADDFA022CC58EA /* sawyer_camp.json */; };
+		E23C6D54DE85A8FF1C761FA8 /* mount_diablo_world.json in Resources */ = {isa = PBXBuildFile; fileRef = D3B6AA26D0986E9D941F8A4E /* mount_diablo_world.json */; };
+		E25E0D90079338904244B37A /* BikeComputerBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 622CCFA64965C264B32486F4 /* BikeComputerBridge.swift */; };
+		E295DB56311835F329C462E6 /* RideRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E96C420515C9775C7A443B2 /* RideRecord.swift */; };
+		E31781DBFFB4087673BF19CE /* World3DShaders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8488EFC8B1B505224EF13D0D /* World3DShaders.swift */; };
+		E424AD7E79848B4DC6021649 /* presidio_lands_end_world.json in Resources */ = {isa = PBXBuildFile; fileRef = FFB2296F3AF80DC972590C95 /* presidio_lands_end_world.json */; };
+		E4F43E26E6A9E537BD2BABED /* RouteBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC101FBE27FD28491994D990 /* RouteBrowserView.swift */; };
+		E53F409E5F89422F377F7D0C /* RideSessionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC48318C069AFC69B9843106 /* RideSessionController.swift */; };
+		E54315FC8029CE644DC7F597 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EE4A134364143D856B1AD926 /* IOKit.framework */; };
+		E61F69A6A67E0459F806CE72 /* GhostModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = C919748BA7F6650F2A600D44 /* GhostModels.swift */; };
+		E7601530D39279F7C203D58C /* StravaRoutesImportSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5033305344F06AFF5F453B6E /* StravaRoutesImportSheet.swift */; };
+		E763A56E3EC36D3BEAC68B7C /* GPXParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 932842D728DB3FB583CF7F35 /* GPXParser.swift */; };
+		E7EC04BFEEF6B381B7BC7E47 /* World3DMetalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B38BBB61ED799F45A03169 /* World3DMetalView.swift */; };
+		E7FD21B3F33D42C0466B8420 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C362D2905140A55F6AF5CC0 /* AppState.swift */; };
+		E8189CC62DCACEA47DFEB8A1 /* RiderProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7795F14B31D53DF23246618 /* RiderProfile.swift */; };
+		E83633EB5EFF21401B247AF0 /* MacMainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78BE2B8D3B2294DE2FBD4839 /* MacMainView.swift */; };
+		E89068514BA6BAB309A5164A /* SimulatorControlsOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3092777602DC8D83FA543DF /* SimulatorControlsOverlay.swift */; };
+		E9C0B2CF283626D48135E1A9 /* mount_tamalpais.json in Resources */ = {isa = PBXBuildFile; fileRef = 92AE59B6AF3F2CAA94F13CF8 /* mount_tamalpais.json */; };
+		EB6D9D59E4C7F6248C518F43 /* RouteLaunchSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE706FB4CA57806D6B71D9D7 /* RouteLaunchSheet.swift */; };
+		EC5EDF2818E34FE30E6126F9 /* FITFileEncoderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7903190CA833310F4A0A8D8B /* FITFileEncoderTests.swift */; };
+		EE35F3AD00B9C12A1F9A12D7 /* DeviceCatalogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4425850695EBA907DF666308 /* DeviceCatalogView.swift */; };
+		EEFB68C8CE32C5F2B9765686 /* World3DSpline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67595E123F1CECF307F259A9 /* World3DSpline.swift */; };
+		F1A1916FFCB71C3FF34544B3 /* TelemetryArbitrator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20DAD47B8CAB68C3087CE1C /* TelemetryArbitrator.swift */; };
+		F34490FFD47F0C1AE84B6A58 /* tunnel_grizzly_peak_world.json in Resources */ = {isa = PBXBuildFile; fileRef = E75B0046E05A0076FFCFA67F /* tunnel_grizzly_peak_world.json */; };
+		F34DD3EB900CFE338701314E /* ANTFECProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7384D4AEBD5E24AD9C63E210 /* ANTFECProtocol.swift */; };
+		F408625B44909506A592B345 /* sawyer_camp_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 818C124C5B2CECA01133922E /* sawyer_camp_world.json */; };
+		F508BF8C03B7C12DD39A9CAF /* RiderProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7795F14B31D53DF23246618 /* RiderProfile.swift */; };
+		F533D2E8FFE4581C5FC49DD8 /* twin_peaks.json in Resources */ = {isa = PBXBuildFile; fileRef = BE82562A99E2E25E9BED0209 /* twin_peaks.json */; };
+		F53CC171E27B7B6A2098B15C /* redwood_pinehurst.json in Resources */ = {isa = PBXBuildFile; fileRef = E93B916E9154149177C6CFB5 /* redwood_pinehurst.json */; };
+		F582D3DFAF50D7CA01E7033F /* mount_tamalpais_world.json in Resources */ = {isa = PBXBuildFile; fileRef = 067D6CBEE81D0FC8C01D2F5E /* mount_tamalpais_world.json */; };
+		F7ABBC5680A291F27C37CAB1 /* World3DSplineAndGeometryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD763F864A41F648D1B3D510 /* World3DSplineAndGeometryTests.swift */; };
+		FCEF1D2EB92560FD1E47C15E /* page_mill.json in Resources */ = {isa = PBXBuildFile; fileRef = A40CA43A4F38D6DF66A4C325 /* page_mill.json */; };
+		FEC95CBD5422FD3E5835FB75 /* CoreBluetooth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9840FCBBED8BA3807E8EEE5C /* CoreBluetooth.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D32732E57BAC8CD788A9B9AE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5891B43BBA1AD5480659C399 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7CCEA726A5B9A60C24E2837F;
+			remoteInfo = BayRideMac;
+		};
+		DF490F4758AFE22230384BF7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5891B43BBA1AD5480659C399 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CCC8CD278A3CEE44D9638669;
+			remoteInfo = BayRide;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00A364FFF7ADDFA022CC58EA /* sawyer_camp.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sawyer_camp.json; sourceTree = "<group>"; };
+		029F95F60E713988276896AD /* presidio_lands_end.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = presidio_lands_end.json; sourceTree = "<group>"; };
+		067D6CBEE81D0FC8C01D2F5E /* mount_tamalpais_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = mount_tamalpais_world.json; sourceTree = "<group>"; };
+		073EC808709445EE98A128FE /* RouteEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteEngineTests.swift; sourceTree = "<group>"; };
+		0C362D2905140A55F6AF5CC0 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		1140BB48343D2D89FF74F498 /* StravaSegmentCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StravaSegmentCache.swift; sourceTree = "<group>"; };
+		196C92F2CD21B45979B39974 /* BayRideMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BayRideMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		19BAA8A8CC332239DCFDE82A /* RideHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideHistoryView.swift; sourceTree = "<group>"; };
+		1B71DAEB73382C3722A76B98 /* BluetoothManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothManager.swift; sourceTree = "<group>"; };
+		1BCE77AC294D81D1D57D5AE9 /* canada_road_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = canada_road_world.json; sourceTree = "<group>"; };
+		1E8ADAC93795324647C0525C /* DeviceCatalogTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceCatalogTests.swift; sourceTree = "<group>"; };
+		221833EF6827C4322F9C99AA /* TelemetryHUDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryHUDView.swift; sourceTree = "<group>"; };
+		232F7C858D24C5237D10B3D1 /* RouteCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteCardView.swift; sourceTree = "<group>"; };
+		296F1EBD0834446638840DCA /* tunitas_creek_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tunitas_creek_world.json; sourceTree = "<group>"; };
+		302E0E284996A40826A1C58A /* kings_mountain_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = kings_mountain_world.json; sourceTree = "<group>"; };
+		35A1B0E48C2CBACEBC3312A3 /* tennessee_valley_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tennessee_valley_world.json; sourceTree = "<group>"; };
+		36BEFE3F6CCF30F0659728FF /* FITFileDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FITFileDecoder.swift; sourceTree = "<group>"; };
+		394E98749DD3E0EF6D2A0DBD /* HealthKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = HealthKit.framework; path = System/Library/Frameworks/HealthKit.framework; sourceTree = SDKROOT; };
+		3A298D97776A7192DA847B41 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		3D2BF1F8A21A948407599264 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		3D88A56C703E53A0FD370D13 /* WorkoutEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutEngineTests.swift; sourceTree = "<group>"; };
+		3DB2CD3373AFC7DFCA53D2BB /* WorkoutLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutLibraryView.swift; sourceTree = "<group>"; };
+		3F0111A2822005B5D83D1CC1 /* highway_9_saratoga.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = highway_9_saratoga.json; sourceTree = "<group>"; };
+		3F026874A10D61ED39D43302 /* RideCockpitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideCockpitView.swift; sourceTree = "<group>"; };
+		400B9CAA2288ED005440CB31 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		40E2A287659FEE27CE2D6CC4 /* PlatformSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlatformSupport.swift; sourceTree = "<group>"; };
+		415F8DABA278698E440564FA /* WahooLegacyProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WahooLegacyProtocol.swift; sourceTree = "<group>"; };
+		42946255CCB1F69CE9EFEBEE /* GhostEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GhostEngineTests.swift; sourceTree = "<group>"; };
+		4425850695EBA907DF666308 /* DeviceCatalogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceCatalogView.swift; sourceTree = "<group>"; };
+		4508869B08FE9C4AB9F602F7 /* MacPlatformTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacPlatformTests.swift; sourceTree = "<group>"; };
+		4660AA4EB32961193E3929A5 /* RideDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideDetailView.swift; sourceTree = "<group>"; };
+		4905F9A64E50BA886D9A62A9 /* RouteEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteEngine.swift; sourceTree = "<group>"; };
+		4AA3E988E1AD721EAFBD5EA1 /* RideSummarySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideSummarySheet.swift; sourceTree = "<group>"; };
+		4BCF5E3BCD1EAD01E2AD39D1 /* bofax_alpine_dam_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = bofax_alpine_dam_world.json; sourceTree = "<group>"; };
+		5033305344F06AFF5F453B6E /* StravaRoutesImportSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StravaRoutesImportSheet.swift; sourceTree = "<group>"; };
+		5112330526D9D8F284BA2DB9 /* WorkoutEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutEngine.swift; sourceTree = "<group>"; };
+		539DA49BF6C9DF46A47A77A2 /* page_mill_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = page_mill_world.json; sourceTree = "<group>"; };
+		540E7AC2ED12C9025B30BF99 /* old_la_honda.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = old_la_honda.json; sourceTree = "<group>"; };
+		55463DE6CCB4DDFD87E6A325 /* GhostPickerSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GhostPickerSection.swift; sourceTree = "<group>"; };
+		56168F1F04905CCD6F3CA31F /* GhostEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GhostEngine.swift; sourceTree = "<group>"; };
+		56DE133D1123E0FD7C7945AF /* old_la_honda_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = old_la_honda_world.json; sourceTree = "<group>"; };
+		56EF91DB7714BBACE564C359 /* World3DController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = World3DController.swift; sourceTree = "<group>"; };
+		571410B03298A19C6E5481BB /* Trail3DMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Trail3DMapView.swift; sourceTree = "<group>"; };
+		58DD5BB6C4A477E4DEFA811E /* CSCAndSensorProtocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSCAndSensorProtocols.swift; sourceTree = "<group>"; };
+		59C636846D79D7FD71139DEC /* StravaService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StravaService.swift; sourceTree = "<group>"; };
+		5B46DC1F367BDA83533A939E /* GPXParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GPXParserTests.swift; sourceTree = "<group>"; };
+		5C4D94303E9B4C13AF9C31D3 /* World3DDataTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = World3DDataTests.swift; sourceTree = "<group>"; };
+		5C5005FC3D6ED51CA18DE869 /* HRMProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HRMProtocol.swift; sourceTree = "<group>"; };
+		622CCFA64965C264B32486F4 /* BikeComputerBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BikeComputerBridge.swift; sourceTree = "<group>"; };
+		6572167DD6FD77E414CE3475 /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		67595E123F1CECF307F259A9 /* World3DSpline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = World3DSpline.swift; sourceTree = "<group>"; };
+		69D55F7F200DB33027C3B272 /* tennessee_valley.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tennessee_valley.json; sourceTree = "<group>"; };
+		6B6D96B73129D29672C7638C /* DeviceModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceModels.swift; sourceTree = "<group>"; };
+		6E96C420515C9775C7A443B2 /* RideRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideRecord.swift; sourceTree = "<group>"; };
+		725F88CDEC7246063BAED43C /* ExtendedAccessoryProtocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtendedAccessoryProtocols.swift; sourceTree = "<group>"; };
+		7384D4AEBD5E24AD9C63E210 /* ANTFECProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ANTFECProtocol.swift; sourceTree = "<group>"; };
+		74F30A476524DDD17F5ECBBB /* MapKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MapKit.framework; path = System/Library/Frameworks/MapKit.framework; sourceTree = SDKROOT; };
+		75778C22825338AA742F7243 /* PhysicsEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhysicsEngineTests.swift; sourceTree = "<group>"; };
+		78433C0D1FB8EBFABA4C8260 /* montebello_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = montebello_world.json; sourceTree = "<group>"; };
+		78BE2B8D3B2294DE2FBD4839 /* MacMainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacMainView.swift; sourceTree = "<group>"; };
+		7903190CA833310F4A0A8D8B /* FITFileEncoderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FITFileEncoderTests.swift; sourceTree = "<group>"; };
+		7A9396C251DD8530CB39225E /* SensorsAndSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorsAndSettingsView.swift; sourceTree = "<group>"; };
+		7BFF6A66BF1CD2ABD14E9BE1 /* World3DGeometryBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = World3DGeometryBuilder.swift; sourceTree = "<group>"; };
+		7EFB9724E823444179E04FD9 /* GhostFileCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GhostFileCodec.swift; sourceTree = "<group>"; };
+		807BFEBB201184C0E7044A04 /* World3DModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = World3DModels.swift; sourceTree = "<group>"; };
+		81701ECC61F05FA35790651B /* SegmentEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentEngine.swift; sourceTree = "<group>"; };
+		818C124C5B2CECA01133922E /* sawyer_camp_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sawyer_camp_world.json; sourceTree = "<group>"; };
+		81C497A19857244F480A6EF7 /* TelemetrySample.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetrySample.swift; sourceTree = "<group>"; };
+		8488EFC8B1B505224EF13D0D /* World3DShaders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = World3DShaders.swift; sourceTree = "<group>"; };
+		8A311AC6A99E12034CBDF74B /* bay_area_segments.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = bay_area_segments.json; sourceTree = "<group>"; };
+		8FB606A87C54BF75CEF0061A /* hawk_hill_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = hawk_hill_world.json; sourceTree = "<group>"; };
+		9227F5C1518B1ABD2150DA09 /* ExtendedProtocolsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtendedProtocolsTests.swift; sourceTree = "<group>"; };
+		92AE59B6AF3F2CAA94F13CF8 /* mount_tamalpais.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = mount_tamalpais.json; sourceTree = "<group>"; };
+		932842D728DB3FB583CF7F35 /* GPXParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GPXParser.swift; sourceTree = "<group>"; };
+		937C77D097BFE69C30BABF44 /* RideSessionControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideSessionControllerTests.swift; sourceTree = "<group>"; };
+		93B6F98B673B455D98528185 /* tunnel_grizzly_peak.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tunnel_grizzly_peak.json; sourceTree = "<group>"; };
+		94D9E235A621E667132FA5AE /* TelemetryArbitratorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryArbitratorTests.swift; sourceTree = "<group>"; };
+		9837F5E8F0977063B830255F /* FTMSProtocolTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FTMSProtocolTests.swift; sourceTree = "<group>"; };
+		9840FCBBED8BA3807E8EEE5C /* CoreBluetooth.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreBluetooth.framework; path = System/Library/Frameworks/CoreBluetooth.framework; sourceTree = SDKROOT; };
+		9B43E02E5AA75C29ABF47BE3 /* marin_headlands_loop.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = marin_headlands_loop.json; sourceTree = "<group>"; };
+		9DCDEED68B84CEA49212D27E /* AuthenticationServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AuthenticationServices.framework; path = System/Library/Frameworks/AuthenticationServices.framework; sourceTree = SDKROOT; };
+		9F0074A203A0401A95505B1D /* twin_peaks_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = twin_peaks_world.json; sourceTree = "<group>"; };
+		A0CA282B68C33DD690A86FA8 /* UniformTypeIdentifiers.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UniformTypeIdentifiers.framework; path = System/Library/Frameworks/UniformTypeIdentifiers.framework; sourceTree = SDKROOT; };
+		A1AE5A2CE3007475CC24522D /* StravaSegmentsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StravaSegmentsTests.swift; sourceTree = "<group>"; };
+		A2AC8328A64A9E54C2E7A894 /* GhostDeltaPillView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GhostDeltaPillView.swift; sourceTree = "<group>"; };
+		A40CA43A4F38D6DF66A4C325 /* page_mill.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = page_mill.json; sourceTree = "<group>"; };
+		A6C28E1AF6148C780B584C56 /* mount_hamilton.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = mount_hamilton.json; sourceTree = "<group>"; };
+		A7795F14B31D53DF23246618 /* RiderProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiderProfile.swift; sourceTree = "<group>"; };
+		AAFDA0E68440AE2C485275A2 /* hawk_hill.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = hawk_hill.json; sourceTree = "<group>"; };
+		AB385943591B43F6B52D07E3 /* RideHistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideHistoryStore.swift; sourceTree = "<group>"; };
+		AE3F4484E01FF4CDC46D8B5A /* SegmentModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentModels.swift; sourceTree = "<group>"; };
+		B1164931ED176BBAFCC88EB4 /* PhysicsEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhysicsEngine.swift; sourceTree = "<group>"; };
+		B27398CED1FF7E0CC3B39D3D /* StructuredWorkout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StructuredWorkout.swift; sourceTree = "<group>"; };
+		B27AB207013CF497ED18F332 /* marin_headlands_loop_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = marin_headlands_loop_world.json; sourceTree = "<group>"; };
+		B3BFCBA77A82F332BAA3CC8C /* MetalKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalKit.framework; path = System/Library/Frameworks/MetalKit.framework; sourceTree = SDKROOT; };
+		B77C1FBEC30D9CFBA631875C /* tunitas_creek.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tunitas_creek.json; sourceTree = "<group>"; };
+		B902D16BFBF4E75825D7D904 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		BC48318C069AFC69B9843106 /* RideSessionController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideSessionController.swift; sourceTree = "<group>"; };
+		BC5F11602DDAE463E545ADD8 /* kings_mountain.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = kings_mountain.json; sourceTree = "<group>"; };
+		BE7EC6D63D7F8D4F5C7A4297 /* ElevationProfileHUD.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElevationProfileHUD.swift; sourceTree = "<group>"; };
+		BE82562A99E2E25E9BED0209 /* twin_peaks.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = twin_peaks.json; sourceTree = "<group>"; };
+		C104F45F4763F5D68111C397 /* BayRideMacTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BayRideMacTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C20754A212E10C2ED69D5377 /* SegmentHUDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentHUDView.swift; sourceTree = "<group>"; };
+		C3C61B411B1F21B928419AF3 /* highway_9_saratoga_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = highway_9_saratoga_world.json; sourceTree = "<group>"; };
+		C4B38BBB61ED799F45A03169 /* World3DMetalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = World3DMetalView.swift; sourceTree = "<group>"; };
+		C919748BA7F6650F2A600D44 /* GhostModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GhostModels.swift; sourceTree = "<group>"; };
+		C9D550DDA2C985B7D546E3BD /* HealthKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitService.swift; sourceTree = "<group>"; };
+		CABC36F97D9C908CAA455DC1 /* redwood_pinehurst_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = redwood_pinehurst_world.json; sourceTree = "<group>"; };
+		CBF8FB30F43724E302685374 /* BikeComputerAndFITTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BikeComputerAndFITTests.swift; sourceTree = "<group>"; };
+		CC101FBE27FD28491994D990 /* RouteBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteBrowserView.swift; sourceTree = "<group>"; };
+		CEE4E86C48FCBA35639991EE /* paradise_loop.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = paradise_loop.json; sourceTree = "<group>"; };
+		D3B6AA26D0986E9D941F8A4E /* mount_diablo_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = mount_diablo_world.json; sourceTree = "<group>"; };
+		D4D5D5B74C6F11992AE2C338 /* BikeSimulator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BikeSimulator.swift; sourceTree = "<group>"; };
+		D61B3B9DC1CE0A791653AF91 /* HrmProtocolTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HrmProtocolTests.swift; sourceTree = "<group>"; };
+		DA1FA4B8255218BD4C9EE15E /* BayRideApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BayRideApp.swift; sourceTree = "<group>"; };
+		DB560054113C14F6231954E1 /* canada_road.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = canada_road.json; sourceTree = "<group>"; };
+		DD763F864A41F648D1B3D510 /* World3DSplineAndGeometryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = World3DSplineAndGeometryTests.swift; sourceTree = "<group>"; };
+		DDD2BB4E15F52B1A561A3282 /* TrailRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrailRoute.swift; sourceTree = "<group>"; };
+		DE706FB4CA57806D6B71D9D7 /* RouteLaunchSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteLaunchSheet.swift; sourceTree = "<group>"; };
+		E041E63508AD969F6E15120D /* BayRide.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BayRide.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E048A6578EE8F0CDD874CD52 /* FTMSProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FTMSProtocol.swift; sourceTree = "<group>"; };
+		E3092777602DC8D83FA543DF /* SimulatorControlsOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulatorControlsOverlay.swift; sourceTree = "<group>"; };
+		E6549848CE1EE047BBD0AA4E /* mount_diablo.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = mount_diablo.json; sourceTree = "<group>"; };
+		E75B0046E05A0076FFCFA67F /* tunnel_grizzly_peak_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tunnel_grizzly_peak_world.json; sourceTree = "<group>"; };
+		E7D09B13DEC41A911A98F2BC /* BayRideMacCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BayRideMacCommands.swift; sourceTree = "<group>"; };
+		E93B916E9154149177C6CFB5 /* redwood_pinehurst.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = redwood_pinehurst.json; sourceTree = "<group>"; };
+		ED48AAD0971DD4A59C80C3EE /* mount_hamilton_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = mount_hamilton_world.json; sourceTree = "<group>"; };
+		ED593870161154B6AB2F9DBB /* SegmentEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentEngineTests.swift; sourceTree = "<group>"; };
+		EDE6C1A6D36DE6B6DCAFBEB5 /* bofax_alpine_dam.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = bofax_alpine_dam.json; sourceTree = "<group>"; };
+		EE4A134364143D856B1AD926 /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+		F1AF58D109BFBD08AC6D9823 /* DeviceCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceCatalog.swift; sourceTree = "<group>"; };
+		F20DAD47B8CAB68C3087CE1C /* TelemetryArbitrator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryArbitrator.swift; sourceTree = "<group>"; };
+		F6E5775747F11BC09B9AE964 /* montebello.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = montebello.json; sourceTree = "<group>"; };
+		F722B2C715590A96C224B0BA /* paradise_loop_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = paradise_loop_world.json; sourceTree = "<group>"; };
+		FCA33DC46711A2901BA0E475 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = System/Library/Frameworks/AppKit.framework; sourceTree = SDKROOT; };
+		FCE09518197CDCE3EFEFE59B /* BayRideTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = BayRideTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FDB724EE62EC1C924D381F2A /* FITFileEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FITFileEncoder.swift; sourceTree = "<group>"; };
+		FFB2296F3AF80DC972590C95 /* presidio_lands_end_world.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = presidio_lands_end_world.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1449D6A15DB0BB01471AAFC6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DDC633873364514002D11A10 /* HealthKit.framework in Frameworks */,
+				DD620A39E4026D801D9FD6BD /* CoreBluetooth.framework in Frameworks */,
+				BB033ACF61CE4C6D75625665 /* MapKit.framework in Frameworks */,
+				66B31DECBC6A6BEBB68E6FA7 /* Metal.framework in Frameworks */,
+				A86462E6D5C0D96FCFC41660 /* MetalKit.framework in Frameworks */,
+				76E16303D496403F9A901D50 /* AuthenticationServices.framework in Frameworks */,
+				C83A97B57785BE8349571544 /* UniformTypeIdentifiers.framework in Frameworks */,
+				27DDE1FBF280E3F8FB5265F4 /* Security.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4458E617E1B0EF6886C02C76 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				626980415911B2AA334C4931 /* AppKit.framework in Frameworks */,
+				FEC95CBD5422FD3E5835FB75 /* CoreBluetooth.framework in Frameworks */,
+				91CB1127163FD396B7AE1787 /* MapKit.framework in Frameworks */,
+				66674FA114FF866F61C1103F /* Metal.framework in Frameworks */,
+				D4C08DC2EC99E9EC19CE416E /* MetalKit.framework in Frameworks */,
+				06835424B6E1275CC0AF6230 /* AuthenticationServices.framework in Frameworks */,
+				0EE676B5EF834A5FF6AA94C5 /* UniformTypeIdentifiers.framework in Frameworks */,
+				8A6D8CC887ED0E7E2508BA64 /* Security.framework in Frameworks */,
+				E54315FC8029CE644DC7F597 /* IOKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		122EAE5EA527080C8D17764F /* Bluetooth */ = {
+			isa = PBXGroup;
+			children = (
+				622CCFA64965C264B32486F4 /* BikeComputerBridge.swift */,
+				D4D5D5B74C6F11992AE2C338 /* BikeSimulator.swift */,
+				1B71DAEB73382C3722A76B98 /* BluetoothManager.swift */,
+				F1AF58D109BFBD08AC6D9823 /* DeviceCatalog.swift */,
+				6B6D96B73129D29672C7638C /* DeviceModels.swift */,
+				E048A6578EE8F0CDD874CD52 /* FTMSProtocol.swift */,
+				5C5005FC3D6ED51CA18DE869 /* HRMProtocol.swift */,
+				F20DAD47B8CAB68C3087CE1C /* TelemetryArbitrator.swift */,
+				7F79F03617535F27C135680B /* Protocols */,
+			);
+			path = Bluetooth;
+			sourceTree = "<group>";
+		};
+		155B6E3204C432FAB2CFE5A1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E041E63508AD969F6E15120D /* BayRide.app */,
+				196C92F2CD21B45979B39974 /* BayRideMac.app */,
+				C104F45F4763F5D68111C397 /* BayRideMacTests.xctest */,
+				FCE09518197CDCE3EFEFE59B /* BayRideTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1A07BF62C734FDF69E923432 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				4660AA4EB32961193E3929A5 /* RideDetailView.swift */,
+				19BAA8A8CC332239DCFDE82A /* RideHistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		240887B5F7A0D2D8833C17F5 /* Routes */ = {
+			isa = PBXGroup;
+			children = (
+				EDE6C1A6D36DE6B6DCAFBEB5 /* bofax_alpine_dam.json */,
+				DB560054113C14F6231954E1 /* canada_road.json */,
+				AAFDA0E68440AE2C485275A2 /* hawk_hill.json */,
+				3F0111A2822005B5D83D1CC1 /* highway_9_saratoga.json */,
+				BC5F11602DDAE463E545ADD8 /* kings_mountain.json */,
+				9B43E02E5AA75C29ABF47BE3 /* marin_headlands_loop.json */,
+				F6E5775747F11BC09B9AE964 /* montebello.json */,
+				E6549848CE1EE047BBD0AA4E /* mount_diablo.json */,
+				A6C28E1AF6148C780B584C56 /* mount_hamilton.json */,
+				92AE59B6AF3F2CAA94F13CF8 /* mount_tamalpais.json */,
+				540E7AC2ED12C9025B30BF99 /* old_la_honda.json */,
+				A40CA43A4F38D6DF66A4C325 /* page_mill.json */,
+				CEE4E86C48FCBA35639991EE /* paradise_loop.json */,
+				029F95F60E713988276896AD /* presidio_lands_end.json */,
+				E93B916E9154149177C6CFB5 /* redwood_pinehurst.json */,
+				00A364FFF7ADDFA022CC58EA /* sawyer_camp.json */,
+				69D55F7F200DB33027C3B272 /* tennessee_valley.json */,
+				B77C1FBEC30D9CFBA631875C /* tunitas_creek.json */,
+				93B6F98B673B455D98528185 /* tunnel_grizzly_peak.json */,
+				BE82562A99E2E25E9BED0209 /* twin_peaks.json */,
+			);
+			path = Routes;
+			sourceTree = "<group>";
+		};
+		34769FF42E4E422D26723168 /* BayRide */ = {
+			isa = PBXGroup;
+			children = (
+				8CE0242777E18B563F438466 /* App */,
+				122EAE5EA527080C8D17764F /* Bluetooth */,
+				D8334396C7A8553B339DCC77 /* Engine */,
+				F56FCE14ECCC46E119F5A358 /* Integrations */,
+				895D36F7D7D6490C5A7E6DBB /* Mac */,
+				6C0E9FECAE84F1961844A7E0 /* Models */,
+				C35ACD3BD3C8CF86F1AD2903 /* Resources */,
+				6A0307534221F21296E33B0F /* Views */,
+				DFD9DA56FF5E14D357B88024 /* World3D */,
+			);
+			path = BayRide;
+			sourceTree = "<group>";
+		};
+		45D5EDF6CF1CBF543B1AEA2F /* BayRideMacTests */ = {
+			isa = PBXGroup;
+			children = (
+				4508869B08FE9C4AB9F602F7 /* MacPlatformTests.swift */,
+			);
+			path = BayRideMacTests;
+			sourceTree = "<group>";
+		};
+		67732A4F0138456BE343C7ED /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				4425850695EBA907DF666308 /* DeviceCatalogView.swift */,
+				7A9396C251DD8530CB39225E /* SensorsAndSettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		6A0307534221F21296E33B0F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B902D16BFBF4E75825D7D904 /* MainTabView.swift */,
+				1A07BF62C734FDF69E923432 /* History */,
+				9A560A46296F9250F5924165 /* Ride */,
+				E66024F48FECCA1359B74AA9 /* Routes */,
+				67732A4F0138456BE343C7ED /* Settings */,
+				A0038E3A6948D06E7399C606 /* Workouts */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		6C0E9FECAE84F1961844A7E0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				C919748BA7F6650F2A600D44 /* GhostModels.swift */,
+				6E96C420515C9775C7A443B2 /* RideRecord.swift */,
+				A7795F14B31D53DF23246618 /* RiderProfile.swift */,
+				AE3F4484E01FF4CDC46D8B5A /* SegmentModels.swift */,
+				B27398CED1FF7E0CC3B39D3D /* StructuredWorkout.swift */,
+				81C497A19857244F480A6EF7 /* TelemetrySample.swift */,
+				DDD2BB4E15F52B1A561A3282 /* TrailRoute.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7F79F03617535F27C135680B /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				7384D4AEBD5E24AD9C63E210 /* ANTFECProtocol.swift */,
+				58DD5BB6C4A477E4DEFA811E /* CSCAndSensorProtocols.swift */,
+				725F88CDEC7246063BAED43C /* ExtendedAccessoryProtocols.swift */,
+				415F8DABA278698E440564FA /* WahooLegacyProtocol.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		895D36F7D7D6490C5A7E6DBB /* Mac */ = {
+			isa = PBXGroup;
+			children = (
+				E7D09B13DEC41A911A98F2BC /* BayRideMacCommands.swift */,
+				78BE2B8D3B2294DE2FBD4839 /* MacMainView.swift */,
+			);
+			path = Mac;
+			sourceTree = "<group>";
+		};
+		8CE0242777E18B563F438466 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				0C362D2905140A55F6AF5CC0 /* AppState.swift */,
+				DA1FA4B8255218BD4C9EE15E /* BayRideApp.swift */,
+				40E2A287659FEE27CE2D6CC4 /* PlatformSupport.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		8ED4B58B81371455950572BC /* BayRideTests */ = {
+			isa = PBXGroup;
+			children = (
+				CBF8FB30F43724E302685374 /* BikeComputerAndFITTests.swift */,
+				1E8ADAC93795324647C0525C /* DeviceCatalogTests.swift */,
+				9227F5C1518B1ABD2150DA09 /* ExtendedProtocolsTests.swift */,
+				7903190CA833310F4A0A8D8B /* FITFileEncoderTests.swift */,
+				9837F5E8F0977063B830255F /* FTMSProtocolTests.swift */,
+				42946255CCB1F69CE9EFEBEE /* GhostEngineTests.swift */,
+				5B46DC1F367BDA83533A939E /* GPXParserTests.swift */,
+				D61B3B9DC1CE0A791653AF91 /* HrmProtocolTests.swift */,
+				75778C22825338AA742F7243 /* PhysicsEngineTests.swift */,
+				937C77D097BFE69C30BABF44 /* RideSessionControllerTests.swift */,
+				073EC808709445EE98A128FE /* RouteEngineTests.swift */,
+				ED593870161154B6AB2F9DBB /* SegmentEngineTests.swift */,
+				A1AE5A2CE3007475CC24522D /* StravaSegmentsTests.swift */,
+				94D9E235A621E667132FA5AE /* TelemetryArbitratorTests.swift */,
+				3D88A56C703E53A0FD370D13 /* WorkoutEngineTests.swift */,
+				5C4D94303E9B4C13AF9C31D3 /* World3DDataTests.swift */,
+				DD763F864A41F648D1B3D510 /* World3DSplineAndGeometryTests.swift */,
+			);
+			path = BayRideTests;
+			sourceTree = "<group>";
+		};
+		9A560A46296F9250F5924165 /* Ride */ = {
+			isa = PBXGroup;
+			children = (
+				BE7EC6D63D7F8D4F5C7A4297 /* ElevationProfileHUD.swift */,
+				A2AC8328A64A9E54C2E7A894 /* GhostDeltaPillView.swift */,
+				3F026874A10D61ED39D43302 /* RideCockpitView.swift */,
+				4AA3E988E1AD721EAFBD5EA1 /* RideSummarySheet.swift */,
+				C20754A212E10C2ED69D5377 /* SegmentHUDView.swift */,
+				E3092777602DC8D83FA543DF /* SimulatorControlsOverlay.swift */,
+				221833EF6827C4322F9C99AA /* TelemetryHUDView.swift */,
+				571410B03298A19C6E5481BB /* Trail3DMapView.swift */,
+			);
+			path = Ride;
+			sourceTree = "<group>";
+		};
+		A0038E3A6948D06E7399C606 /* Workouts */ = {
+			isa = PBXGroup;
+			children = (
+				3DB2CD3373AFC7DFCA53D2BB /* WorkoutLibraryView.swift */,
+			);
+			path = Workouts;
+			sourceTree = "<group>";
+		};
+		B54159476D09720F9CAC78CF /* Segments */ = {
+			isa = PBXGroup;
+			children = (
+				8A311AC6A99E12034CBDF74B /* bay_area_segments.json */,
+			);
+			path = Segments;
+			sourceTree = "<group>";
+		};
+		BEEF1DA22365E9D809E48E53 = {
+			isa = PBXGroup;
+			children = (
+				34769FF42E4E422D26723168 /* BayRide */,
+				45D5EDF6CF1CBF543B1AEA2F /* BayRideMacTests */,
+				8ED4B58B81371455950572BC /* BayRideTests */,
+				E115BF58EACCDD6EE1723725 /* Frameworks */,
+				155B6E3204C432FAB2CFE5A1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C35ACD3BD3C8CF86F1AD2903 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				400B9CAA2288ED005440CB31 /* Assets.xcassets */,
+				240887B5F7A0D2D8833C17F5 /* Routes */,
+				B54159476D09720F9CAC78CF /* Segments */,
+				CD9D4525DA77AC6B0FD296F8 /* World3D */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		CD9D4525DA77AC6B0FD296F8 /* World3D */ = {
+			isa = PBXGroup;
+			children = (
+				4BCF5E3BCD1EAD01E2AD39D1 /* bofax_alpine_dam_world.json */,
+				1BCE77AC294D81D1D57D5AE9 /* canada_road_world.json */,
+				8FB606A87C54BF75CEF0061A /* hawk_hill_world.json */,
+				C3C61B411B1F21B928419AF3 /* highway_9_saratoga_world.json */,
+				302E0E284996A40826A1C58A /* kings_mountain_world.json */,
+				B27AB207013CF497ED18F332 /* marin_headlands_loop_world.json */,
+				78433C0D1FB8EBFABA4C8260 /* montebello_world.json */,
+				D3B6AA26D0986E9D941F8A4E /* mount_diablo_world.json */,
+				ED48AAD0971DD4A59C80C3EE /* mount_hamilton_world.json */,
+				067D6CBEE81D0FC8C01D2F5E /* mount_tamalpais_world.json */,
+				56DE133D1123E0FD7C7945AF /* old_la_honda_world.json */,
+				539DA49BF6C9DF46A47A77A2 /* page_mill_world.json */,
+				F722B2C715590A96C224B0BA /* paradise_loop_world.json */,
+				FFB2296F3AF80DC972590C95 /* presidio_lands_end_world.json */,
+				CABC36F97D9C908CAA455DC1 /* redwood_pinehurst_world.json */,
+				818C124C5B2CECA01133922E /* sawyer_camp_world.json */,
+				35A1B0E48C2CBACEBC3312A3 /* tennessee_valley_world.json */,
+				296F1EBD0834446638840DCA /* tunitas_creek_world.json */,
+				E75B0046E05A0076FFCFA67F /* tunnel_grizzly_peak_world.json */,
+				9F0074A203A0401A95505B1D /* twin_peaks_world.json */,
+			);
+			path = World3D;
+			sourceTree = "<group>";
+		};
+		D8334396C7A8553B339DCC77 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				56168F1F04905CCD6F3CA31F /* GhostEngine.swift */,
+				932842D728DB3FB583CF7F35 /* GPXParser.swift */,
+				B1164931ED176BBAFCC88EB4 /* PhysicsEngine.swift */,
+				BC48318C069AFC69B9843106 /* RideSessionController.swift */,
+				4905F9A64E50BA886D9A62A9 /* RouteEngine.swift */,
+				81701ECC61F05FA35790651B /* SegmentEngine.swift */,
+				5112330526D9D8F284BA2DB9 /* WorkoutEngine.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		DFD9DA56FF5E14D357B88024 /* World3D */ = {
+			isa = PBXGroup;
+			children = (
+				56EF91DB7714BBACE564C359 /* World3DController.swift */,
+				7BFF6A66BF1CD2ABD14E9BE1 /* World3DGeometryBuilder.swift */,
+				C4B38BBB61ED799F45A03169 /* World3DMetalView.swift */,
+				807BFEBB201184C0E7044A04 /* World3DModels.swift */,
+				8488EFC8B1B505224EF13D0D /* World3DShaders.swift */,
+				67595E123F1CECF307F259A9 /* World3DSpline.swift */,
+			);
+			path = World3D;
+			sourceTree = "<group>";
+		};
+		E115BF58EACCDD6EE1723725 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				FCA33DC46711A2901BA0E475 /* AppKit.framework */,
+				9DCDEED68B84CEA49212D27E /* AuthenticationServices.framework */,
+				9840FCBBED8BA3807E8EEE5C /* CoreBluetooth.framework */,
+				394E98749DD3E0EF6D2A0DBD /* HealthKit.framework */,
+				EE4A134364143D856B1AD926 /* IOKit.framework */,
+				74F30A476524DDD17F5ECBBB /* MapKit.framework */,
+				6572167DD6FD77E414CE3475 /* Metal.framework */,
+				B3BFCBA77A82F332BAA3CC8C /* MetalKit.framework */,
+				3A298D97776A7192DA847B41 /* Security.framework */,
+				A0CA282B68C33DD690A86FA8 /* UniformTypeIdentifiers.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E66024F48FECCA1359B74AA9 /* Routes */ = {
+			isa = PBXGroup;
+			children = (
+				55463DE6CCB4DDFD87E6A325 /* GhostPickerSection.swift */,
+				CC101FBE27FD28491994D990 /* RouteBrowserView.swift */,
+				232F7C858D24C5237D10B3D1 /* RouteCardView.swift */,
+				DE706FB4CA57806D6B71D9D7 /* RouteLaunchSheet.swift */,
+				5033305344F06AFF5F453B6E /* StravaRoutesImportSheet.swift */,
+			);
+			path = Routes;
+			sourceTree = "<group>";
+		};
+		F56FCE14ECCC46E119F5A358 /* Integrations */ = {
+			isa = PBXGroup;
+			children = (
+				36BEFE3F6CCF30F0659728FF /* FITFileDecoder.swift */,
+				FDB724EE62EC1C924D381F2A /* FITFileEncoder.swift */,
+				7EFB9724E823444179E04FD9 /* GhostFileCodec.swift */,
+				C9D550DDA2C985B7D546E3BD /* HealthKitService.swift */,
+				3D2BF1F8A21A948407599264 /* KeychainHelper.swift */,
+				AB385943591B43F6B52D07E3 /* RideHistoryStore.swift */,
+				1140BB48343D2D89FF74F498 /* StravaSegmentCache.swift */,
+				59C636846D79D7FD71139DEC /* StravaService.swift */,
+			);
+			path = Integrations;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7CCEA726A5B9A60C24E2837F /* BayRideMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4CECC69F088BCA0FCF9CBE4 /* Build configuration list for PBXNativeTarget "BayRideMac" */;
+			buildPhases = (
+				CF20E14C3B0F295D9664099A /* Sources */,
+				210A742077973CF32747E22E /* Resources */,
+				4458E617E1B0EF6886C02C76 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BayRideMac;
+			packageProductDependencies = (
+			);
+			productName = BayRideMac;
+			productReference = 196C92F2CD21B45979B39974 /* BayRideMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7F0985D6C3D9C2895D3D29E6 /* BayRideTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CD3EB157C3692DB2C3E56848 /* Build configuration list for PBXNativeTarget "BayRideTests" */;
+			buildPhases = (
+				B764F4D0BF6ED53FA30C47B4 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EE549D3BD42E4E832684B4ED /* PBXTargetDependency */,
+			);
+			name = BayRideTests;
+			packageProductDependencies = (
+			);
+			productName = BayRideTests;
+			productReference = FCE09518197CDCE3EFEFE59B /* BayRideTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CCC8CD278A3CEE44D9638669 /* BayRide */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CEE447E4AD075DEE457312C9 /* Build configuration list for PBXNativeTarget "BayRide" */;
+			buildPhases = (
+				0CD6A88BA32AEF29A9229B39 /* Sources */,
+				73D39A3A51C57E8883D77017 /* Resources */,
+				1449D6A15DB0BB01471AAFC6 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BayRide;
+			packageProductDependencies = (
+			);
+			productName = BayRide;
+			productReference = E041E63508AD969F6E15120D /* BayRide.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DA8EFCB450471CA1E909B367 /* BayRideMacTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A11DE518CFAC8C51BED21ECA /* Build configuration list for PBXNativeTarget "BayRideMacTests" */;
+			buildPhases = (
+				D3C9DFE92544F40C9CA4D5A3 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				426E4A9E44B12403360D188E /* PBXTargetDependency */,
+			);
+			name = BayRideMacTests;
+			packageProductDependencies = (
+			);
+			productName = BayRideMacTests;
+			productReference = C104F45F4763F5D68111C397 /* BayRideMacTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5891B43BBA1AD5480659C399 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					7CCEA726A5B9A60C24E2837F = {
+						DevelopmentTeam = "";
+					};
+					CCC8CD278A3CEE44D9638669 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = B4734ECE53C21AD764225398 /* Build configuration list for PBXProject "BayRide" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = BEEF1DA22365E9D809E48E53;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 155B6E3204C432FAB2CFE5A1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CCC8CD278A3CEE44D9638669 /* BayRide */,
+				7CCEA726A5B9A60C24E2837F /* BayRideMac */,
+				DA8EFCB450471CA1E909B367 /* BayRideMacTests */,
+				7F0985D6C3D9C2895D3D29E6 /* BayRideTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		210A742077973CF32747E22E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3C4A63DBFB34F302C84E1D17 /* Assets.xcassets in Resources */,
+				73D66FADCEA16A156C94C1FE /* bay_area_segments.json in Resources */,
+				90C04AEBB5EC5D85A8F4FD52 /* bofax_alpine_dam.json in Resources */,
+				0D07993E94E18E4A79304EB8 /* bofax_alpine_dam_world.json in Resources */,
+				598907C4887AE9C3062049E7 /* canada_road.json in Resources */,
+				408DBC99924FC44356247654 /* canada_road_world.json in Resources */,
+				D6E3462A90EBCCEDD1D70B15 /* hawk_hill.json in Resources */,
+				016DC4E29A6DDCC1C41BC43D /* hawk_hill_world.json in Resources */,
+				B6A0487FE11A3F13C95EA772 /* highway_9_saratoga.json in Resources */,
+				49CE5F4A105AB2D13D7E1E15 /* highway_9_saratoga_world.json in Resources */,
+				3ADF932EAA0BF070FDE20E5A /* kings_mountain.json in Resources */,
+				4B75973ACD5981F62E4DAE19 /* kings_mountain_world.json in Resources */,
+				46DE65CB93A3C96CCF61C486 /* marin_headlands_loop.json in Resources */,
+				D8585D0D34D9B6F08CE22A98 /* marin_headlands_loop_world.json in Resources */,
+				8F704ED96B42DF31DFD17A21 /* montebello.json in Resources */,
+				9894636A4B0628EA96B82F21 /* montebello_world.json in Resources */,
+				596499EE75285DD51B2DC8B5 /* mount_diablo.json in Resources */,
+				E23C6D54DE85A8FF1C761FA8 /* mount_diablo_world.json in Resources */,
+				D8216D50194E60DF2C03442B /* mount_hamilton.json in Resources */,
+				1CD8D5B6012D81C72A791F17 /* mount_hamilton_world.json in Resources */,
+				0BDA59DDC73A5858A6413D00 /* mount_tamalpais.json in Resources */,
+				997BB309E907F4D0F901CF98 /* mount_tamalpais_world.json in Resources */,
+				8598054D3F0E3DBB1BCD1138 /* old_la_honda.json in Resources */,
+				AFE2E20F406B65E4DEEDFE6F /* old_la_honda_world.json in Resources */,
+				FCEF1D2EB92560FD1E47C15E /* page_mill.json in Resources */,
+				44985D10AE595A655DDF1FDD /* page_mill_world.json in Resources */,
+				29065858F2FF92AE6C6597D9 /* paradise_loop.json in Resources */,
+				75FE413F1912C165C984835A /* paradise_loop_world.json in Resources */,
+				6C8E7A0BB4AE16B6BAD35353 /* presidio_lands_end.json in Resources */,
+				E424AD7E79848B4DC6021649 /* presidio_lands_end_world.json in Resources */,
+				F53CC171E27B7B6A2098B15C /* redwood_pinehurst.json in Resources */,
+				D5E11FB8AB1C57DD38B0D717 /* redwood_pinehurst_world.json in Resources */,
+				E208EEDA6DC9A96716D59457 /* sawyer_camp.json in Resources */,
+				9CE4975C4EDD7BF7B7DBB713 /* sawyer_camp_world.json in Resources */,
+				9A50092B477DED0CCBB7205A /* tennessee_valley.json in Resources */,
+				0B8A77C026B5CAD72DBEBD89 /* tennessee_valley_world.json in Resources */,
+				2212CDBC120A2B2A42D4CB93 /* tunitas_creek.json in Resources */,
+				3BB682AF684D302ACB02FA0F /* tunitas_creek_world.json in Resources */,
+				850B0FA1CA269C93BC765E29 /* tunnel_grizzly_peak.json in Resources */,
+				6E09C2F7E066FC937A25CA54 /* tunnel_grizzly_peak_world.json in Resources */,
+				F533D2E8FFE4581C5FC49DD8 /* twin_peaks.json in Resources */,
+				6AB3310C16836D0A9D4075E9 /* twin_peaks_world.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		73D39A3A51C57E8883D77017 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B3474731385FE7166CB7A600 /* Assets.xcassets in Resources */,
+				991C0A71A8E4C4CC1AE234BC /* bay_area_segments.json in Resources */,
+				1B2D972091958E92B4C5B1E3 /* bofax_alpine_dam.json in Resources */,
+				60DB81ED4A53146C6A474372 /* bofax_alpine_dam_world.json in Resources */,
+				BEA868B1F44F46D412227486 /* canada_road.json in Resources */,
+				7D2D51E8F4C0182E266E775B /* canada_road_world.json in Resources */,
+				8CA3098A85FDB8F3F4C6DB6D /* hawk_hill.json in Resources */,
+				1CA360D406E88008B69ACDC8 /* hawk_hill_world.json in Resources */,
+				73A08F8B9A652A9E021261E4 /* highway_9_saratoga.json in Resources */,
+				6C00E83A4A076FDB5C02DEF3 /* highway_9_saratoga_world.json in Resources */,
+				16952780A35477E20F2AD992 /* kings_mountain.json in Resources */,
+				4D65EC9D6F87A904AC22936F /* kings_mountain_world.json in Resources */,
+				1DD5F47D93D974D3CE47FFCD /* marin_headlands_loop.json in Resources */,
+				CA448D2231035D55BBB4E2F2 /* marin_headlands_loop_world.json in Resources */,
+				A3FE78579965A95A2CED777E /* montebello.json in Resources */,
+				96D9AF14005B2D016002D030 /* montebello_world.json in Resources */,
+				2E7AE79C29C99D6B2E2BB04D /* mount_diablo.json in Resources */,
+				6108C5415A1B0CAAEDEC19AE /* mount_diablo_world.json in Resources */,
+				D63CF6DBA9B882F92927EC9A /* mount_hamilton.json in Resources */,
+				BE91886E636064C4A4081EE8 /* mount_hamilton_world.json in Resources */,
+				E9C0B2CF283626D48135E1A9 /* mount_tamalpais.json in Resources */,
+				F582D3DFAF50D7CA01E7033F /* mount_tamalpais_world.json in Resources */,
+				9726D6B8823E6A0D38FCBC72 /* old_la_honda.json in Resources */,
+				52FB7B4A4744C02DF2A4D4F9 /* old_la_honda_world.json in Resources */,
+				A2C1AF6694C136CC66B45774 /* page_mill.json in Resources */,
+				5DC83DF427E9CD71A7794AFE /* page_mill_world.json in Resources */,
+				44D8041FF64AEF2AA5E24A60 /* paradise_loop.json in Resources */,
+				6B01F3A43BFA8D76E0593688 /* paradise_loop_world.json in Resources */,
+				C7576A3AE1A59B705BA1903A /* presidio_lands_end.json in Resources */,
+				8F57582A8A372414CFE6481B /* presidio_lands_end_world.json in Resources */,
+				DF16AED034AF6B2E5C531D95 /* redwood_pinehurst.json in Resources */,
+				E202811ADC7011086EA2DF88 /* redwood_pinehurst_world.json in Resources */,
+				4BC88486270647462825EDB1 /* sawyer_camp.json in Resources */,
+				F408625B44909506A592B345 /* sawyer_camp_world.json in Resources */,
+				C7FF25A78AE2D2CF6AD75123 /* tennessee_valley.json in Resources */,
+				66E94B13E902941EC8CF14A5 /* tennessee_valley_world.json in Resources */,
+				108CF9C5EBD8C2FBD09444F5 /* tunitas_creek.json in Resources */,
+				063F7C28C1A4F5018AA0D71C /* tunitas_creek_world.json in Resources */,
+				0F72BCE6047D5602253AA818 /* tunnel_grizzly_peak.json in Resources */,
+				F34490FFD47F0C1AE84B6A58 /* tunnel_grizzly_peak_world.json in Resources */,
+				247B8E2089369730ECBB88BF /* twin_peaks.json in Resources */,
+				144A9FB1E69051EBABB18FAC /* twin_peaks_world.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0CD6A88BA32AEF29A9229B39 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69FECAA32604C7DAD496DC81 /* ANTFECProtocol.swift in Sources */,
+				E7FD21B3F33D42C0466B8420 /* AppState.swift in Sources */,
+				14C575BE80CB78624CAA4A3E /* BayRideApp.swift in Sources */,
+				4B1ADFD7BD4FD77F35E623DF /* BikeComputerBridge.swift in Sources */,
+				353C80283AB731008AAA925A /* BikeSimulator.swift in Sources */,
+				B2D012ADC972CA170C24C38D /* BluetoothManager.swift in Sources */,
+				2D6924A25586D411289A0617 /* CSCAndSensorProtocols.swift in Sources */,
+				6A2881C8525DCF9441DC818A /* DeviceCatalog.swift in Sources */,
+				BC835B74637EF0C0A00F0437 /* DeviceCatalogView.swift in Sources */,
+				98868CDC1764FFD993D86B1D /* DeviceModels.swift in Sources */,
+				4D3A8FAB3D4FD2624CA3F185 /* ElevationProfileHUD.swift in Sources */,
+				13F123963CACC16D2F701809 /* ExtendedAccessoryProtocols.swift in Sources */,
+				71EA1E78A7A47F1F1ADD6105 /* FITFileDecoder.swift in Sources */,
+				D1593E949957A2491F6BF844 /* FITFileEncoder.swift in Sources */,
+				54B98ED873C8B5C7E52C2FAF /* FTMSProtocol.swift in Sources */,
+				56E5628C403C21B6B25A1886 /* GPXParser.swift in Sources */,
+				08FB8E6000F52B05F661D106 /* GhostDeltaPillView.swift in Sources */,
+				609DA78093929A05C34AEBAE /* GhostEngine.swift in Sources */,
+				58D6744B3D77F312E1C8DA58 /* GhostFileCodec.swift in Sources */,
+				E61F69A6A67E0459F806CE72 /* GhostModels.swift in Sources */,
+				D03B0D8C582DE741799CECED /* GhostPickerSection.swift in Sources */,
+				CA681371C9DD0C1821211BB1 /* HRMProtocol.swift in Sources */,
+				BE5E3C2205DFCA36429ECCAC /* HealthKitService.swift in Sources */,
+				B7C7AE95FFEC7E9279F7A095 /* KeychainHelper.swift in Sources */,
+				0AE38CACC354AA93F6840C84 /* MainTabView.swift in Sources */,
+				BCE77FDB24722F37EAF38551 /* PhysicsEngine.swift in Sources */,
+				6ED1D1D28C68CF9AB92B0F6D /* PlatformSupport.swift in Sources */,
+				78D9FC9D75319E84BA622713 /* RideCockpitView.swift in Sources */,
+				3A348DB0B17BA5D837C371EE /* RideDetailView.swift in Sources */,
+				6E8E6B6E6E03DDC699837BE8 /* RideHistoryStore.swift in Sources */,
+				1B72E6560E8418E6DC88CFF6 /* RideHistoryView.swift in Sources */,
+				E295DB56311835F329C462E6 /* RideRecord.swift in Sources */,
+				E53F409E5F89422F377F7D0C /* RideSessionController.swift in Sources */,
+				87D1CB494CE1852939DAD227 /* RideSummarySheet.swift in Sources */,
+				E8189CC62DCACEA47DFEB8A1 /* RiderProfile.swift in Sources */,
+				142D731B79D785AA2D974995 /* RouteBrowserView.swift in Sources */,
+				A2808D1591871DD28B0EA7AD /* RouteCardView.swift in Sources */,
+				40BBF227D05DC6E74903B08B /* RouteEngine.swift in Sources */,
+				AA1ADDCB053C63B0832E0533 /* RouteLaunchSheet.swift in Sources */,
+				58EE5A678937F1748A93A5A4 /* SegmentEngine.swift in Sources */,
+				B757072516480040428504E3 /* SegmentHUDView.swift in Sources */,
+				A13673AF44E299D9F41B3EBC /* SegmentModels.swift in Sources */,
+				B0C11BAD0FFE8478028A3671 /* SensorsAndSettingsView.swift in Sources */,
+				E89068514BA6BAB309A5164A /* SimulatorControlsOverlay.swift in Sources */,
+				1663F7E5E3C0F100C2A9C4E1 /* StravaRoutesImportSheet.swift in Sources */,
+				330E4A3204B3F4352950EE11 /* StravaSegmentCache.swift in Sources */,
+				D8CAD4C2A048356DABA58C23 /* StravaService.swift in Sources */,
+				6251BE75AE0F3BDC27ED3DD2 /* StructuredWorkout.swift in Sources */,
+				F1A1916FFCB71C3FF34544B3 /* TelemetryArbitrator.swift in Sources */,
+				556EB7CEBFD905D9B2DC4AA4 /* TelemetryHUDView.swift in Sources */,
+				61E00FFBEFD24638903E68F5 /* TelemetrySample.swift in Sources */,
+				5C7C08F8C5AE03D634C43AC9 /* Trail3DMapView.swift in Sources */,
+				D2983F58F0A6E454D78CFD18 /* TrailRoute.swift in Sources */,
+				03D3022DFF6722700D3CFE31 /* WahooLegacyProtocol.swift in Sources */,
+				C04BE3AA0631DC6481A9F3C0 /* WorkoutEngine.swift in Sources */,
+				C9B861A1070831E911E0C4CC /* WorkoutLibraryView.swift in Sources */,
+				65636C2BA8257985600B5C36 /* World3DController.swift in Sources */,
+				8A3CCA54189F2D58159ADCFF /* World3DGeometryBuilder.swift in Sources */,
+				E7EC04BFEEF6B381B7BC7E47 /* World3DMetalView.swift in Sources */,
+				0757BAA721907F5617976B39 /* World3DModels.swift in Sources */,
+				E31781DBFFB4087673BF19CE /* World3DShaders.swift in Sources */,
+				566E09D83B4C85AC7D5342A0 /* World3DSpline.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B764F4D0BF6ED53FA30C47B4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				517FBA6A7C8A7B5A92B5CFCF /* BikeComputerAndFITTests.swift in Sources */,
+				90E43CC843DF760780A59632 /* DeviceCatalogTests.swift in Sources */,
+				83001A09A057AF0A151C6B11 /* ExtendedProtocolsTests.swift in Sources */,
+				EC5EDF2818E34FE30E6126F9 /* FITFileEncoderTests.swift in Sources */,
+				4E113BEDAA802C5EB96A71BB /* FTMSProtocolTests.swift in Sources */,
+				B5146BEA4EA31570DB9E9F2D /* GPXParserTests.swift in Sources */,
+				05A6B7F3AA8DA98E14050EFB /* GhostEngineTests.swift in Sources */,
+				D0DC9F781B766C86EB04699E /* HrmProtocolTests.swift in Sources */,
+				46B2B962F77AAB0E8F71926E /* PhysicsEngineTests.swift in Sources */,
+				B62FC363206A3DC612270354 /* RideSessionControllerTests.swift in Sources */,
+				65BD0453CEB725174B8B2E23 /* RouteEngineTests.swift in Sources */,
+				1B78331C9D8ADEA9BE1E6162 /* SegmentEngineTests.swift in Sources */,
+				5C0617C85F882BB41BC55F38 /* StravaSegmentsTests.swift in Sources */,
+				39876DC791874D5960E29F30 /* TelemetryArbitratorTests.swift in Sources */,
+				4A63362FDE777B3D64B9EF7A /* WorkoutEngineTests.swift in Sources */,
+				57D704F1670DCAB58D51F1D4 /* World3DDataTests.swift in Sources */,
+				31FD253B7D8F4D1224D76658 /* World3DSplineAndGeometryTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF20E14C3B0F295D9664099A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F34DD3EB900CFE338701314E /* ANTFECProtocol.swift in Sources */,
+				AA442BC069B5BDEBACE8F100 /* AppState.swift in Sources */,
+				9F01B253EDCB680022C5DAA2 /* BayRideApp.swift in Sources */,
+				8DE45EA339D767A30AEFE649 /* BayRideMacCommands.swift in Sources */,
+				E25E0D90079338904244B37A /* BikeComputerBridge.swift in Sources */,
+				ABE8E91F5895403B89106632 /* BikeSimulator.swift in Sources */,
+				88FE846E9F2D4577CFEFC31A /* BluetoothManager.swift in Sources */,
+				846C605D3983AFC01C574DB0 /* CSCAndSensorProtocols.swift in Sources */,
+				91B3AE400F0E551DA19205E8 /* DeviceCatalog.swift in Sources */,
+				EE35F3AD00B9C12A1F9A12D7 /* DeviceCatalogView.swift in Sources */,
+				58A7D305338E44B15935570B /* DeviceModels.swift in Sources */,
+				B76F30F4A17AD9C4260ED9B3 /* ElevationProfileHUD.swift in Sources */,
+				3EF508DAB12503BC7A940BA6 /* ExtendedAccessoryProtocols.swift in Sources */,
+				75C1A84A5424A3143D14475A /* FITFileDecoder.swift in Sources */,
+				46D996C2E0E7F8EE4BC3B18C /* FITFileEncoder.swift in Sources */,
+				DFFFF34A58EFBD0B5EF256B2 /* FTMSProtocol.swift in Sources */,
+				E763A56E3EC36D3BEAC68B7C /* GPXParser.swift in Sources */,
+				3D9597125F15BD97D59228CE /* GhostDeltaPillView.swift in Sources */,
+				478276BF934BB8F50FB2F703 /* GhostEngine.swift in Sources */,
+				99310455BF90AC6F2F593BDF /* GhostFileCodec.swift in Sources */,
+				DBEFB0281C9E0F9D8D9B5E5A /* GhostModels.swift in Sources */,
+				00481FBC20D230A36031ED30 /* GhostPickerSection.swift in Sources */,
+				17CE4EB3EC21F06F2BD048ED /* HRMProtocol.swift in Sources */,
+				0D156B55439792756DF7C443 /* HealthKitService.swift in Sources */,
+				699C3B783926D129553EF761 /* KeychainHelper.swift in Sources */,
+				E83633EB5EFF21401B247AF0 /* MacMainView.swift in Sources */,
+				E1C045B16D150CB7CF30A5C6 /* PhysicsEngine.swift in Sources */,
+				2AC373036DE66F0B9AD01D5E /* PlatformSupport.swift in Sources */,
+				CD899911952BC1C2ACD556F4 /* RideCockpitView.swift in Sources */,
+				292093574A65B2402C5DEB9C /* RideDetailView.swift in Sources */,
+				8B53A24F0CFA29141F412B48 /* RideHistoryStore.swift in Sources */,
+				23ACD4320687BED73DB3F3A7 /* RideHistoryView.swift in Sources */,
+				D36910CE77C6C13ABE76F54D /* RideRecord.swift in Sources */,
+				503F0C6C8124B050108EAE19 /* RideSessionController.swift in Sources */,
+				B97C820AEFE3CE0B99A378B9 /* RideSummarySheet.swift in Sources */,
+				F508BF8C03B7C12DD39A9CAF /* RiderProfile.swift in Sources */,
+				E4F43E26E6A9E537BD2BABED /* RouteBrowserView.swift in Sources */,
+				8688D1E110F75582785E8B2B /* RouteCardView.swift in Sources */,
+				8B2086ED7B798EE3F8B8C624 /* RouteEngine.swift in Sources */,
+				EB6D9D59E4C7F6248C518F43 /* RouteLaunchSheet.swift in Sources */,
+				900A811B100C0AF06347D2D5 /* SegmentEngine.swift in Sources */,
+				4EE58F086E2F06B8E72CBF4F /* SegmentHUDView.swift in Sources */,
+				74615D0735E0579BCD116C27 /* SegmentModels.swift in Sources */,
+				CAE118875F879568D8A91468 /* SensorsAndSettingsView.swift in Sources */,
+				C0FC5F6FCF665DB081354A4E /* SimulatorControlsOverlay.swift in Sources */,
+				E7601530D39279F7C203D58C /* StravaRoutesImportSheet.swift in Sources */,
+				A14A359EE6FF5B71E8BDF4FD /* StravaSegmentCache.swift in Sources */,
+				942164BD5DA442870860EAF1 /* StravaService.swift in Sources */,
+				C2DDDC0FBFC992A126A312EC /* StructuredWorkout.swift in Sources */,
+				DEA1537FF92ECF6BFF37B289 /* TelemetryArbitrator.swift in Sources */,
+				142B1ADE931EA5A23E205793 /* TelemetryHUDView.swift in Sources */,
+				30DC2F483502FE5816DBCFED /* TelemetrySample.swift in Sources */,
+				0745C66B4095B463D423D841 /* Trail3DMapView.swift in Sources */,
+				BE5129EF15D2358807509D6C /* TrailRoute.swift in Sources */,
+				8988B6536568B26373EC021E /* WahooLegacyProtocol.swift in Sources */,
+				498EE73F4C4AF5E182728FE0 /* WorkoutEngine.swift in Sources */,
+				2B5B580C2BD62DC551B4C3D1 /* WorkoutLibraryView.swift in Sources */,
+				9C98C082429E59F9C39C64D5 /* World3DController.swift in Sources */,
+				B959A1EB1074BCCC0C7872F4 /* World3DGeometryBuilder.swift in Sources */,
+				081D81BFC9778CF134EC3E09 /* World3DMetalView.swift in Sources */,
+				B125ECDDFCB7DB68C2AE5A5D /* World3DModels.swift in Sources */,
+				955DEFA12149C1B3C7BD0088 /* World3DShaders.swift in Sources */,
+				EEFB68C8CE32C5F2B9765686 /* World3DSpline.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D3C9DFE92544F40C9CA4D5A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E07863FC59635F8118B0E58B /* BikeComputerAndFITTests.swift in Sources */,
+				C9F6D07C403B1A574ED12084 /* DeviceCatalogTests.swift in Sources */,
+				87954A72619A801360631C5F /* ExtendedProtocolsTests.swift in Sources */,
+				773270CA1F6FB55097B661AD /* FITFileEncoderTests.swift in Sources */,
+				21AA07E097480EC8AB0E181C /* FTMSProtocolTests.swift in Sources */,
+				A33AD1686F866770746C2D30 /* GPXParserTests.swift in Sources */,
+				5E017A21B88CFEEE301B5826 /* GhostEngineTests.swift in Sources */,
+				A238835F4BB0AD8A27D0803C /* HrmProtocolTests.swift in Sources */,
+				5E9352CCA92670D32D7CEC32 /* MacPlatformTests.swift in Sources */,
+				A953324F6144348ECB7122A1 /* PhysicsEngineTests.swift in Sources */,
+				C7F7F50724F7DFFDC000F958 /* RideSessionControllerTests.swift in Sources */,
+				69D812C0B01DF98283D527D8 /* RouteEngineTests.swift in Sources */,
+				4CB682FBB75B241109572CEE /* SegmentEngineTests.swift in Sources */,
+				762BB969ED0A47BC95CBBC83 /* StravaSegmentsTests.swift in Sources */,
+				568FF2946C4815A3A12C9CF3 /* TelemetryArbitratorTests.swift in Sources */,
+				A9B752F85622578B09BC9A63 /* WorkoutEngineTests.swift in Sources */,
+				6F0E08FEB4C096F6C0E366FD /* World3DDataTests.swift in Sources */,
+				F7ABBC5680A291F27C37CAB1 /* World3DSplineAndGeometryTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		426E4A9E44B12403360D188E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7CCEA726A5B9A60C24E2837F /* BayRideMac */;
+			targetProxy = D32732E57BAC8CD788A9B9AE /* PBXContainerItemProxy */;
+		};
+		EE549D3BD42E4E832684B4ED /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CCC8CD278A3CEE44D9638669 /* BayRide */;
+			targetProxy = DF490F4758AFE22230384BF7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		23CB076E2037D02B613AD521 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bayride.mac.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BayRide.app/Contents/MacOS/BayRide";
+			};
+			name = Release;
+		};
+		357E726F583BFB0F7C85A283 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = BayRide/App/BayRide.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = BayRide/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bayride.app;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4ED40AFB7E49B636766B03FF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "BayRide/App/BayRide-macOS.entitlements";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				INFOPLIST_FILE = "BayRide/App/Info-macOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bayride.mac;
+				PRODUCT_MODULE_NAME = BayRide;
+				PRODUCT_NAME = BayRide;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		70E1F4F833EFDD0655423104 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bayride.mac.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BayRide.app/Contents/MacOS/BayRide";
+			};
+			name = Debug;
+		};
+		733032BE204DA53511F572EC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		83CAE00D37D8E3EBD8B7F90E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.bayride.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BayRide.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BayRide";
+			};
+			name = Debug;
+		};
+		8B0A64D66EC1AFF74E0203BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "BayRide/App/BayRide-macOS.entitlements";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				INFOPLIST_FILE = "BayRide/App/Info-macOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bayride.mac;
+				PRODUCT_MODULE_NAME = BayRide;
+				PRODUCT_NAME = BayRide;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		989F145FD32032F54E84F145 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.bayride.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BayRide.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BayRide";
+			};
+			name = Release;
+		};
+		AACE86DCBD9E2142C4E28AF6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		B5DA68EBA98FD3B85C946950 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = BayRide/App/BayRide.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = BayRide/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bayride.app;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A11DE518CFAC8C51BED21ECA /* Build configuration list for PBXNativeTarget "BayRideMacTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				70E1F4F833EFDD0655423104 /* Debug */,
+				23CB076E2037D02B613AD521 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B4734ECE53C21AD764225398 /* Build configuration list for PBXProject "BayRide" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AACE86DCBD9E2142C4E28AF6 /* Debug */,
+				733032BE204DA53511F572EC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CD3EB157C3692DB2C3E56848 /* Build configuration list for PBXNativeTarget "BayRideTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83CAE00D37D8E3EBD8B7F90E /* Debug */,
+				989F145FD32032F54E84F145 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CEE447E4AD075DEE457312C9 /* Build configuration list for PBXNativeTarget "BayRide" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				357E726F583BFB0F7C85A283 /* Debug */,
+				B5DA68EBA98FD3B85C946950 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F4CECC69F088BCA0FCF9CBE4 /* Build configuration list for PBXNativeTarget "BayRideMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8B0A64D66EC1AFF74E0203BC /* Debug */,
+				4ED40AFB7E49B636766B03FF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5891B43BBA1AD5480659C399 /* Project object */;
+}
